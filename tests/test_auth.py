@@ -17,3 +17,15 @@ def test_sans_secret_key_la_cle_de_session_n_est_pas_devinable(monkeypatch):
     monkeypatch.delenv("SECRET_KEY", raising=False)
     a, b = main.cle_de_session(), main.cle_de_session()
     assert a != "dev-seulement" and len(a) >= 32 and a == b      # aléatoire, stable pour le processus
+
+
+def test_acces_libre_ouvre_l_appli_sans_mot_de_passe(anon_client, monkeypatch):
+    monkeypatch.setenv("ACCES_LIBRE", "1")
+    assert anon_client.get("/", follow_redirects=False).status_code == 200
+    r = anon_client.get("/login", follow_redirects=False)
+    assert r.status_code == 303 and r.headers["location"] == "/"
+
+
+def test_sans_acces_libre_le_mot_de_passe_reste_exige(anon_client, monkeypatch):
+    monkeypatch.setenv("ACCES_LIBRE", "0")
+    assert anon_client.get("/", follow_redirects=False).status_code == 303

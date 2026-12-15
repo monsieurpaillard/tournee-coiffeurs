@@ -20,13 +20,20 @@ class NonConnecte(Exception):
     pass
 
 
+def acces_libre() -> bool:
+    """ACCES_LIBRE=1 : l'appli s'ouvre sans mot de passe à quiconque a l'adresse."""
+    return config.env("ACCES_LIBRE") == "1"
+
+
 def require_login(request: Request) -> None:
-    if not request.session.get("ok"):
+    if not acces_libre() and not request.session.get("ok"):
         raise NonConnecte()
 
 
 @router.get("/login")
 def page_login(request: Request):
+    if acces_libre():
+        return RedirectResponse("/", status_code=303)
     return templates.TemplateResponse(request, "login.html", {"erreur": False})
 
 

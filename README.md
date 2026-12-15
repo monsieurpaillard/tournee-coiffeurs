@@ -28,6 +28,7 @@ pytest
 |---|---|
 | `DATABASE_URL` | Base Postgres (SQLite `local.db` par défaut) |
 | `APP_PASSWORD` | Mot de passe unique de l'appli |
+| `ACCES_LIBRE` | `1` pour ouvrir l'appli sans mot de passe (toute personne ayant l'adresse peut alors tout modifier) |
 | `SECRET_KEY` | Clé de signature des sessions |
 | `PHOTO_BACKEND` | `local` (défaut) ou `supabase` |
 | `CONTACTS` | Numéros affichés en fin de feuille : `Nom 06 00 00 00 00;Nom 06 …` |
