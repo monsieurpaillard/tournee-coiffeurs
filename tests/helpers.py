@@ -1,4 +1,4 @@
-from app.models import Bouquet, Emplacement, Lieu, Mouvement
+from coiffeurs.models import Bouquet, Emplacement, Lieu, Mouvement
 
 
 def bouquet(session, numero):

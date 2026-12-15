@@ -1,7 +1,7 @@
 from datetime import date
 
-from app import planner, services
-from app.models import Mouvement, Tournee
+from coiffeurs import planner, services
+from coiffeurs.models import Mouvement, Tournee
 from tests.helpers import bouquet, bouquet_libre, mouvement_de, mouvements
 
 

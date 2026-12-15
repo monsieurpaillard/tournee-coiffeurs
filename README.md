@@ -12,8 +12,8 @@ Appli web mobile qui prépare la tournée vélo mensuelle des coiffeurs : elle p
 ```bash
 pip install -r requirements.txt
 export APP_PASSWORD=essai SECRET_KEY=$(python -c "import secrets;print(secrets.token_urlsafe(48))")
-python -m seed.seed --photos data/photos      # base SQLite locale (local.db) + photos
-uvicorn app.main:create_app --factory --reload
+python -m coiffeurs.seed.seed --photos coiffeurs/seed/photos      # base SQLite locale (local.db) + photos
+uvicorn coiffeurs.main:create_app --factory --reload
 ```
 
 ## Tests
@@ -36,7 +36,7 @@ pytest
 
 ## Organisation du code
 
-- `app/planner.py` : calcul pur des propositions et des chargements du vélo.
-- `app/services.py` : vie d'une tournée (créer, refuser, choisir, clôturer) et état des lieux.
-- `app/feuille.py`, `app/pdf.py` : feuille de route (page publique `/f/{jeton}` et PDF).
-- `app/routes/` : écrans. `seed/` : données de départ tirées du Catalogue Coiffeur.
+- `coiffeurs/planner.py` : calcul pur des propositions et des chargements du vélo.
+- `coiffeurs/services.py` : vie d'une tournée (créer, refuser, choisir, clôturer) et état des lieux.
+- `coiffeurs/feuille.py`, `coiffeurs/pdf.py` : feuille de route (page publique `/f/{jeton}` et PDF).
+- `coiffeurs/routes/` : écrans. `coiffeurs/seed/` : données de départ tirées du Catalogue Coiffeur.

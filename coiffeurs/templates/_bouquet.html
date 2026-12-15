@@ -1,5 +1,5 @@
 {# Vignette d'un bouquet : photo si elle existe, sinon son nom. #}
 {% macro vignette(b, classe="") -%}
-{% if b and b.photo %}<img class="vignette {{ classe }}" src="{{ b.photo }}" alt="{{ b.libelle }}" loading="lazy">
+{% if b and b.photo %}<img class="vignette {{ classe }}" src="{{ base if b.photo.startswith('/') else '' }}{{ b.photo }}" alt="{{ b.libelle }}" loading="lazy">
 {% else %}<span class="vignette vide {{ classe }}" aria-hidden="true">{{ "?" if not b else "sans photo" }}</span>{% endif %}
 {%- endmacro %}

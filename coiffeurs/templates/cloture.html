@@ -3,7 +3,7 @@
 <h1>Clôturer la tournée {{ t.numero }}</h1>
 <p class="sous">{{ t.date|date_fr }}. Laisse vide ce qui s'est passé comme prévu ; corrige seulement ce qui a changé. La clôture met à jour l'historique et ne se défait pas.</p>
 {% if erreur %}<p class="alerte" role="alert">{{ erreur }}</p>{% endif %}
-<form method="post" action="/tournees/{{ t.id }}/cloture">
+<form method="post" action="{{ base }}/tournees/{{ t.id }}/cloture">
 <ul class="liste">
 {% for a in t.arrets %}{% for m in a.mouvements %}
   <li class="ligne"><div class="corps">

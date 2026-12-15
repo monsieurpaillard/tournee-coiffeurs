@@ -2,7 +2,7 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import DeclarativeBase, sessionmaker
 
-from app import config
+from coiffeurs import config
 
 
 class Base(DeclarativeBase):

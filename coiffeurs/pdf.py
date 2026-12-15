@@ -8,7 +8,7 @@ import httpx
 from fpdf import FPDF
 from PIL import Image
 
-from app import feuille, texte
+from coiffeurs import feuille, storage, texte
 
 STATIC = Path(__file__).parent / "static"
 POLICES = STATIC / "fonts"
@@ -21,7 +21,9 @@ def _photo(adresse: str) -> io.BytesIO | None:
         return None
     if adresse not in _cache:
         try:
-            if adresse.startswith("/static/"):
+            if adresse.startswith("/photos/"):
+                brut = (storage.DOSSIER_LOCAL / adresse[len("/photos/"):]).read_bytes()
+            elif adresse.startswith("/static/"):
                 brut = (STATIC / adresse[len("/static/"):]).read_bytes()
             else:
                 r = httpx.get(adresse, timeout=15)

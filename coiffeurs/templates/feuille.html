@@ -8,7 +8,7 @@
 <h1>Feuille de route tournée {{ t.numero }}</h1>
 <p class="date">{{ t.date|date_fr }}</p>
 {% if t.statut == "brouillon" %}<p class="alerte">Brouillon : la tournée n'est pas encore entièrement validée.</p>{% endif %}
-<p class="noprint"><a class="btn clair" href="/f/{{ t.token }}.pdf">Télécharger le PDF</a></p>
+<p class="noprint"><a class="btn clair" href="{{ base }}/f/{{ t.token }}.pdf">Télécharger le PDF</a></p>
 
 {% for dj in demi_journees %}
 <section>

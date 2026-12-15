@@ -1,6 +1,6 @@
 """Chargement des données de départ : bouquets, lieux, historique, état initial.
 
-Usage : python -m seed.seed [--photos data/photos]
+Usage : python -m coiffeurs.seed.seed [--photos coiffeurs/seed/photos]
 Sans effet si la base est déjà chargée.
 """
 import argparse
@@ -9,8 +9,8 @@ import json
 import secrets
 from pathlib import Path
 
-from app import db, storage
-from app.models import Arret, Bouquet, Emplacement, Lieu, Mouvement, Tournee
+from coiffeurs import db, storage
+from coiffeurs.models import Arret, Bouquet, Emplacement, Lieu, Mouvement, Tournee
 
 ICI = Path(__file__).parent
 

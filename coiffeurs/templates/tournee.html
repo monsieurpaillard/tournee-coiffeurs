@@ -4,9 +4,9 @@
 <h1>Tournée {{ t.numero }}</h1>
 <p class="sous">{{ t.date|date_fr }} · {{ pluriel(t.arrets|length, "arrêt") }}</p>
 <div class="rangee">
-  {% if t.statut == "brouillon" %}<a class="btn" href="/tournees/{{ t.id }}/swipe">Continuer la validation</a>{% endif %}
-  {% if t.statut != "brouillon" %}<a class="btn" href="/f/{{ t.token }}">Feuille de route</a>{% endif %}
-  {% if t.statut == "validee" %}<a class="btn clair" href="/tournees/{{ t.id }}/cloture">Clôturer</a>{% endif %}
+  {% if t.statut == "brouillon" %}<a class="btn" href="{{ base }}/tournees/{{ t.id }}/swipe">Continuer la validation</a>{% endif %}
+  {% if t.statut != "brouillon" %}<a class="btn" href="{{ base }}/f/{{ t.token }}">Feuille de route</a>{% endif %}
+  {% if t.statut == "validee" %}<a class="btn clair" href="{{ base }}/tournees/{{ t.id }}/cloture">Clôturer</a>{% endif %}
 </div>
 {% for dj, titre in [("matin", "Matin"), ("aprem", "Après-midi")] %}
 <h2>{{ titre }}</h2>
@@ -26,16 +26,16 @@
           <span class="badge {{ 'neutre' if m.statut != 'propose' else '' }}">{{ {"propose": "à valider", "valide": "validé", "realise": "fait"}[m.statut] }}</span>
           <div class="sous">Récupère {{ m.bouquet_repris.libelle if m.bouquet_repris else "rien" }}</div>
           {% if t.statut != "cloturee" and m.statut == "valide" %}
-          <form method="post" action="/mouvements/{{ m.id }}/rouvrir"><button class="lien">Revenir dessus</button></form>
+          <form method="post" action="{{ base }}/mouvements/{{ m.id }}/rouvrir"><button class="lien">Revenir dessus</button></form>
           {% endif %}
         </div>
       </div>
       {% endfor %}
       {% if t.statut != "cloturee" %}
       <div class="rangee">
-        <form method="post" action="/arrets/{{ a.id }}/deplacer"><input type="hidden" name="sens" value="-1"><button class="btn petit" aria-label="Monter {{ a.lieu.nom }}">↑</button></form>
-        <form method="post" action="/arrets/{{ a.id }}/deplacer"><input type="hidden" name="sens" value="1"><button class="btn petit" aria-label="Descendre {{ a.lieu.nom }}">↓</button></form>
-        <form method="post" action="/arrets/{{ a.id }}/retirer"><button class="btn petit">Retirer de la tournée</button></form>
+        <form method="post" action="{{ base }}/arrets/{{ a.id }}/deplacer"><input type="hidden" name="sens" value="-1"><button class="btn petit" aria-label="Monter {{ a.lieu.nom }}">↑</button></form>
+        <form method="post" action="{{ base }}/arrets/{{ a.id }}/deplacer"><input type="hidden" name="sens" value="1"><button class="btn petit" aria-label="Descendre {{ a.lieu.nom }}">↓</button></form>
+        <form method="post" action="{{ base }}/arrets/{{ a.id }}/retirer"><button class="btn petit">Retirer de la tournée</button></form>
       </div>
       {% endif %}
     </div>
@@ -45,7 +45,7 @@
 {% endfor %}
 {% if t.statut != "cloturee" and autres %}
 <h2>Ajouter un arrêt</h2>
-<form method="post" action="/tournees/{{ t.id }}/arrets" class="rangee">
+<form method="post" action="{{ base }}/tournees/{{ t.id }}/arrets" class="rangee">
   <select name="lieu_id" aria-label="Lieu à ajouter" style="flex:1">
     {% for l in autres %}<option value="{{ l.id }}">{{ l.nom }}</option>{% endfor %}
   </select>

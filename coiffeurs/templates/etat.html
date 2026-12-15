@@ -18,7 +18,7 @@
         {% if b %}{{ b.libelle }}{% if b.a_confirmer %} <span class="badge">à confirmer</span>{% endif %}
         {% else %}Aucun bouquet <span class="badge">à confirmer</span>{% endif %}
       </div>
-      <form method="post" action="/etat/{{ e.id }}" class="rangee">
+      <form method="post" action="{{ base }}/etat/{{ e.id }}" class="rangee">
         <input name="numero" inputmode="numeric" pattern="[0-9]*" placeholder="N°" aria-label="Numéro du bouquet en place chez {{ lieu.nom }}">
         <button class="btn petit">Corriger</button>
       </form>

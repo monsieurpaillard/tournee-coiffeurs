@@ -6,7 +6,7 @@ import datetime as dt
 from sqlalchemy import JSON, Boolean, Date, ForeignKey, Integer, String, Text
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
-from app.db import Base
+from coiffeurs.db import Base
 
 COULEURS = ["blanc", "rose", "rouge", "orange", "jaune", "violet", "vert", "bleu"]
 FORMES = ["rond_360", "haut", "touffu", "graphique"]

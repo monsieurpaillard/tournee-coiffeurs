@@ -1,7 +1,7 @@
 import re
 
 from tests.helpers import mouvement_de
-from app.models import Tournee
+from coiffeurs.models import Tournee
 
 
 def action(html, verbe):
@@ -87,7 +87,7 @@ def test_liste_des_tournees(client_seede):
 
 
 def test_action_sur_tournee_cloturee_ne_plante_pas(client_seede, seede):
-    from app import services
+    from coiffeurs import services
     creer(client_seede)
     t = seede.query(Tournee).filter_by(numero=13).one()
     m = mouvement_de(seede, t, "Mozart")

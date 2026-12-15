@@ -3,7 +3,7 @@
 {% block classe %}ecran-swipe{% endblock %}
 {% block contenu %}
 {% set b = m.bouquet_pose %}
-<p class="progression">Arrêt {{ arret.ordre }}/{{ total }} · tournée {{ t.numero }} · <a href="/tournees/{{ t.id }}">voir tous les arrêts</a></p>
+<p class="progression">Arrêt {{ arret.ordre }}/{{ total }} · tournée {{ t.numero }} · <a href="{{ base }}/tournees/{{ t.id }}">voir tous les arrêts</a></p>
 <h1>{{ arret.lieu.nom }}</h1>
 {% if m.emplacement.libelle %}<p class="sous">{{ m.emplacement.libelle }}</p>{% endif %}
 <p class="gouts">{% if arret.lieu.gouts_texte %}Goûts : {{ arret.lieu.gouts_texte }}{% else %}Pas de préférence connue.{% endif %}</p>
@@ -12,7 +12,7 @@
 <div class="alerte" role="alert">
   <p>{{ alerte.texte }}</p>
   {% if alerte.type == "deja_eu" %}
-  <form method="post" action="/mouvements/{{ m.id }}/choisir">
+  <form method="post" action="{{ base }}/mouvements/{{ m.id }}/choisir">
     <input type="hidden" name="numero" value="{{ numero }}"><input type="hidden" name="confirmer" value="1">
     <button class="btn">Le poser quand même</button>
   </form>
@@ -39,12 +39,12 @@
 
 <div class="actions">
   {% if b %}<button type="button" class="btn non" id="ouvrir-refus">← Refuser</button>{% endif %}
-  <form method="post" action="/mouvements/{{ m.id }}/valider" id="form-valider">
+  <form method="post" action="{{ base }}/mouvements/{{ m.id }}/valider" id="form-valider">
     <button class="btn ok plein">{{ "Valider →" if b else "Passer sans bouquet →" }}</button>
   </form>
 </div>
 
-<form method="post" action="/mouvements/{{ m.id }}/choisir" class="rangee choisir">
+<form method="post" action="{{ base }}/mouvements/{{ m.id }}/choisir" class="rangee choisir">
   <label for="numero">Ou choisir un numéro</label>
   <input id="numero" name="numero" inputmode="numeric" pattern="[0-9]*" placeholder="N°" required>
   <button class="btn clair">Proposer</button>
@@ -52,7 +52,7 @@
 
 {% if b %}
 <dialog id="refus">
-  <form method="post" action="/mouvements/{{ m.id }}/refuser" class="motifs">
+  <form method="post" action="{{ base }}/mouvements/{{ m.id }}/refuser" class="motifs">
     <h2>Pourquoi refuser {{ b.libelle }} ?</h2>
     {% if m.origine != "repris" %}<button class="btn clair plein" name="motif" value="pas_en_stock">Pas en stock cette fois</button>{% endif %}
     <button class="btn clair plein" name="motif" value="ne_convient_pas">Ne convient pas à ce salon</button>
@@ -62,4 +62,4 @@
 </dialog>
 {% endif %}
 {% endblock %}
-{% block scripts %}<script src="/static/swipe.js"></script>{% endblock %}
+{% block scripts %}<script src="{{ base }}/static/swipe.js"></script>{% endblock %}

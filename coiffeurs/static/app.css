@@ -88,3 +88,4 @@ legend { font-size: 13px; color: var(--doux); padding: 0 4px; }
 .tuile[open] summary .vignette.grande { max-width: 220px; }
 label { font-size: 14px; color: var(--doux); }
 label input, label select { margin-left: 4px; color: var(--encre); }
+.nav .retour { flex: none; padding: 10px 8px; color: #fff; }

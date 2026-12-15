@@ -1,6 +1,6 @@
 from datetime import date
 
-from app.planner import BouquetInfo, Contexte, Slot, interdit, proposer
+from coiffeurs.planner import BouquetInfo, Contexte, Slot, interdit, proposer
 
 
 def slot(ordre, lieu, en_place=None, aime=(), evite=(), forme=None, verrou=None, dj="matin"):

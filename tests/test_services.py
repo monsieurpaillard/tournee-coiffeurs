@@ -2,8 +2,8 @@ from datetime import date
 
 import pytest
 
-from app.models import Mouvement
-from app.services import (TourneeOuverte, ajouter_arret, choisir, cloturer, creer_tournee, deplacer_arret,
+from coiffeurs.models import Mouvement
+from coiffeurs.services import (TourneeOuverte, ajouter_arret, choisir, cloturer, creer_tournee, deplacer_arret,
                           refuser, retirer_arret, valider)
 from tests.helpers import bouquet, bouquet_libre, lieu, mouvement_de, mouvements
 

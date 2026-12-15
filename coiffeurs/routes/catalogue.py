@@ -5,10 +5,10 @@ from fastapi import APIRouter, Depends, Form, HTTPException, Request, UploadFile
 from fastapi.responses import RedirectResponse
 from PIL import Image
 
-from app import services, storage
-from app.auth import require_login, templates
-from app.db import get_session
-from app.models import COULEURS, FORMES, SAISONS, Bouquet
+from coiffeurs import services, storage
+from coiffeurs.auth import require_login, templates
+from coiffeurs.db import get_session
+from coiffeurs.models import COULEURS, FORMES, SAISONS, Bouquet
 
 router = APIRouter(dependencies=[Depends(require_login)])
 TAILLE_MAX = 15 * 1024 * 1024

@@ -4,8 +4,8 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field
 
-from app import config
-from app.models import Bouquet, Tournee
+from coiffeurs import config
+from coiffeurs.models import Bouquet, Tournee
 
 NOMS = {"matin": "MATIN", "aprem": "APRÈS-MIDI"}
 

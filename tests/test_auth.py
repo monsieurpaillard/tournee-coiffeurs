@@ -13,7 +13,7 @@ def test_bon_mot_de_passe_ouvre_la_session(anon_client):
 
 
 def test_sans_secret_key_la_cle_de_session_n_est_pas_devinable(monkeypatch):
-    from app import main
+    from coiffeurs import main
     monkeypatch.delenv("SECRET_KEY", raising=False)
     a, b = main.cle_de_session(), main.cle_de_session()
     assert a != "dev-seulement" and len(a) >= 32 and a == b      # aléatoire, stable pour le processus

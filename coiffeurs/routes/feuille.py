@@ -2,10 +2,10 @@
 from fastapi import APIRouter, Depends, HTTPException, Request
 from fastapi.responses import Response
 
-from app import feuille, pdf
-from app.auth import templates
-from app.db import get_session
-from app.models import Tournee
+from coiffeurs import feuille, pdf
+from coiffeurs.auth import templates
+from coiffeurs.db import get_session
+from coiffeurs.models import Tournee
 
 router = APIRouter()
 

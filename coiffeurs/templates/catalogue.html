@@ -16,7 +16,7 @@
 {% if erreur %}<p class="alerte" role="alert">{{ erreur }}</p>{% endif %}
 <details class="ligne bloc">
   <summary><strong>Ajouter un bouquet</strong></summary>
-  <form method="post" action="/catalogue" enctype="multipart/form-data" class="fiche">
+  <form method="post" action="{{ base }}/catalogue" enctype="multipart/form-data" class="fiche">
     <label>Numéro <input name="numero" inputmode="numeric" pattern="[0-9]*" required style="width:90px"></label>
     {{ champs() }}
     <button class="btn">Ajouter</button>
@@ -31,7 +31,7 @@
       <span class="sous">{% if b.statut == "en_place" and b.emplacement %}{{ b.emplacement.lieu.nom }}{% else %}à l'atelier{% endif %}</span>
       <span class="sous">{{ b.couleurs|join(", ") }}{% if b.forme %} · {{ LIBELLES_FORME[b.forme] }}{% endif %}{% if b.saison != "toutes" %} · {{ LIBELLES_SAISON[b.saison] }}{% endif %}</span>
     </summary>
-    <form method="post" action="/catalogue/{{ b.id }}" enctype="multipart/form-data" class="fiche">
+    <form method="post" action="{{ base }}/catalogue/{{ b.id }}" enctype="multipart/form-data" class="fiche">
       {% if b.numero is none %}<label>Numéro <input name="numero" inputmode="numeric" pattern="[0-9]*" style="width:90px"></label>{% endif %}
       {{ champs(b) }}
       <button class="btn">Enregistrer</button>

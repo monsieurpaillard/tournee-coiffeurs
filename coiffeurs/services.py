@@ -1,7 +1,7 @@
 """Opérations métier sur l'état des lieux et les tournées."""
 from __future__ import annotations
 
-from app.models import Bouquet, Emplacement
+from coiffeurs.models import Bouquet, Emplacement
 
 
 class NumeroInconnu(Exception):
@@ -36,8 +36,8 @@ from datetime import date
 
 from sqlalchemy import func
 
-from app import planner
-from app.models import Arret, Exclusion, Lieu, Mouvement, Tournee
+from coiffeurs import planner
+from coiffeurs.models import Arret, Exclusion, Lieu, Mouvement, Tournee
 
 MOTIFS = ("pas_en_stock", "nexiste_plus", "ne_convient_pas")
 

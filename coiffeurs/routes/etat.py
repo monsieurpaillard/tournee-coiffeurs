@@ -2,10 +2,10 @@
 from fastapi import APIRouter, Depends, Form, Request
 from fastapi.responses import RedirectResponse
 
-from app import services
-from app.auth import require_login, templates
-from app.db import get_session
-from app.models import Lieu
+from coiffeurs import services
+from coiffeurs.auth import require_login, templates
+from coiffeurs.db import get_session
+from coiffeurs.models import Lieu
 
 router = APIRouter(dependencies=[Depends(require_login)])
 

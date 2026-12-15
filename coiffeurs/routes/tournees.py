@@ -4,10 +4,10 @@ import datetime as dt
 from fastapi import APIRouter, Depends, Form, HTTPException, Request
 from fastapi.responses import RedirectResponse
 
-from app import services, texte
-from app.auth import require_login, templates
-from app.db import get_session
-from app.models import Arret, Lieu, Mouvement, Tournee
+from coiffeurs import services, texte
+from coiffeurs.auth import require_login, templates
+from coiffeurs.db import get_session
+from coiffeurs.models import Arret, Lieu, Mouvement, Tournee
 
 router = APIRouter(dependencies=[Depends(require_login)])
 

@@ -17,7 +17,7 @@ def test_catalogue_affiche_les_bouquets_et_leur_position(client_seede):
 
 
 def test_ajouter_un_bouquet(client_seede, seede, tmp_path, monkeypatch):
-    from app import storage
+    from coiffeurs import storage
     monkeypatch.setattr(storage, "DOSSIER_LOCAL", tmp_path)
     r = client_seede.post("/catalogue", data={"numero": "71", "couleurs": ["rose", "blanc"], "forme": "haut",
                                                "saison": "toutes"},

@@ -11,8 +11,8 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 from sqlalchemy.pool import StaticPool
 
-from app import db
-from app.main import create_app
+from coiffeurs import db
+from coiffeurs.main import create_app
 
 
 @pytest.fixture()
@@ -45,7 +45,7 @@ def client(engine):
 
 @pytest.fixture()
 def seede(session):
-    from seed.seed import charger
+    from coiffeurs.seed.seed import charger
     charger(session, None)
     return session
 
@@ -59,7 +59,7 @@ def client_seede(seede, client):
 def tournee_validee(seede):
     """La tournée du 6 janvier 2027, tous arrêts validés."""
     from datetime import date
-    from app import services
+    from coiffeurs import services
     t = services.creer_tournee(seede, date(2027, 1, 6))
     for a in t.arrets:
         for m in a.mouvements:

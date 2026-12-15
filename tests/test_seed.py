@@ -1,5 +1,5 @@
-from app.models import Bouquet, Emplacement, Lieu, Mouvement, Tournee
-from seed.seed import charger
+from coiffeurs.models import Bouquet, Emplacement, Lieu, Mouvement, Tournee
+from coiffeurs.seed.seed import charger
 from tests.helpers import bouquet
 
 

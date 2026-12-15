@@ -3,9 +3,9 @@ from pathlib import Path
 
 import httpx
 
-from app import config
+from coiffeurs import config
 
-DOSSIER_LOCAL = Path(__file__).parent / "static" / "photos"
+DOSSIER_LOCAL = Path(config.env("PHOTO_DIR") or Path(__file__).parent / "static" / "photos")
 BUCKET = "bouquets"
 
 
@@ -24,4 +24,4 @@ def enregistrer(nom: str, contenu: bytes, type_mime: str = "image/jpeg") -> str:
         return f"{base}/storage/v1/object/public/{BUCKET}/{nom}"
     DOSSIER_LOCAL.mkdir(parents=True, exist_ok=True)
     (DOSSIER_LOCAL / nom).write_bytes(contenu)
-    return f"/static/photos/{nom}"
+    return f"/photos/{nom}"

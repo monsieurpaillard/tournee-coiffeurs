@@ -1,5 +1,5 @@
-from app.feuille import construire
-from app import services
+from coiffeurs.feuille import construire
+from coiffeurs import services
 from tests.helpers import mouvement_de
 
 
@@ -66,7 +66,7 @@ def test_pdf(anon_client, tournee_validee):
 
 
 def test_titre_amene_s_accorde():
-    from app.feuille import titre_amene
+    from coiffeurs.feuille import titre_amene
     assert titre_amene(1) == "Amène : 1 nouveau bouquet"
     assert titre_amene(5) == "Amène : 5 nouveaux bouquets"
     assert titre_amene(0) == "Amène : aucun nouveau bouquet"

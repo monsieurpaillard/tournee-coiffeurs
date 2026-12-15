@@ -9,17 +9,17 @@
     <div class="sous">{{ "Validée, à clôturer après la livraison" if ouverte.statut == "validee" else "En préparation" }}</div>
     <div class="rangee">
       {% if ouverte.statut == "validee" %}
-      <a class="btn" href="/f/{{ ouverte.token }}">Feuille de route</a>
-      <a class="btn clair" href="/tournees/{{ ouverte.id }}/cloture">Clôturer</a>
+      <a class="btn" href="{{ base }}/f/{{ ouverte.token }}">Feuille de route</a>
+      <a class="btn clair" href="{{ base }}/tournees/{{ ouverte.id }}/cloture">Clôturer</a>
       {% else %}
-      <a class="btn" href="/tournees/{{ ouverte.id }}/swipe">Continuer la validation</a>
+      <a class="btn" href="{{ base }}/tournees/{{ ouverte.id }}/swipe">Continuer la validation</a>
       {% endif %}
-      <a class="btn clair" href="/tournees/{{ ouverte.id }}">Arrêts</a>
+      <a class="btn clair" href="{{ base }}/tournees/{{ ouverte.id }}">Arrêts</a>
     </div>
   </div>
 </div>
 {% else %}
-<form method="post" action="/tournees" class="ligne">
+<form method="post" action="{{ base }}/tournees" class="ligne">
   <div class="corps">
     <label for="date"><strong>Préparer la prochaine tournée</strong></label>
     <div class="rangee">
@@ -34,7 +34,7 @@
 {% for t in tournees if t.statut == "cloturee" %}
   <li class="ligne"><div class="corps"><strong>Tournée {{ t.numero }}</strong> · {{ t.date|date_fr(false) }}
     <span class="sous">· {{ pluriel(t.arrets|length, "arrêt") }}</span>
-    {% if t.numero > 12 %}<div><a href="/f/{{ t.token }}">Feuille de route</a></div>{% endif %}</div></li>
+    {% if t.numero > 12 %}<div><a href="{{ base }}/f/{{ t.token }}">Feuille de route</a></div>{% endif %}</div></li>
 {% endfor %}
 </ul>
 {% endblock %}
