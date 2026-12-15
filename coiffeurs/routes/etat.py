@@ -23,12 +23,22 @@ def etat(request: Request, session=Depends(get_session)):
 
 
 @router.post("/etat/{emplacement_id}")
-def corriger(request: Request, emplacement_id: int, numero: str = Form(""), session=Depends(get_session)):
+def corriger(request: Request, emplacement_id: int, numero: str = Form(""), vider: str = Form(""),
+             confirmer: str = Form(""), session=Depends(get_session)):
     numero = numero.strip()
+    retour = RedirectResponse(f"/#e{emplacement_id}", status_code=303)
+    if confirmer:
+        services.confirmer(session, emplacement_id)
+        return retour
+    if vider:
+        services.placer(session, emplacement_id, None)
+        return retour
+    if not numero:
+        return retour                      # « Corriger » sans numéro : on ne touche à rien
     if numero and not numero.isdigit():
         return _page(request, session, f"« {numero} » n'est pas un numéro de bouquet.", 400)
     try:
-        services.placer(session, emplacement_id, int(numero) if numero else None)
+        services.placer(session, emplacement_id, int(numero))
     except services.NumeroInconnu:
         return _page(request, session, f"Le bouquet {numero} n'existe pas dans le catalogue.", 400)
-    return RedirectResponse(f"/#e{emplacement_id}", status_code=303)
+    return retour

@@ -2,7 +2,7 @@
 {% from "_bouquet.html" import vignette with context %}
 {% block contenu %}
 <h1>État des lieux</h1>
-<p class="sous">Le bouquet en place chez chaque client. Corrige une ligne en tapant le bon numéro.</p>
+<p class="sous">Le bouquet en place chez chaque client. Si une ligne est fausse, tape le bon numéro puis « Corriger ». Si elle est juste, il n'y a rien à faire.</p>
 {% if erreur %}<p class="alerte" role="alert">{{ erreur }}</p>{% endif %}
 {% for dj, titre in [("matin", "Matin"), ("aprem", "Après-midi")] %}
 <h2>{{ titre }}</h2>
@@ -21,6 +21,8 @@
       <form method="post" action="{{ base }}/etat/{{ e.id }}" class="rangee">
         <input name="numero" inputmode="numeric" pattern="[0-9]*" placeholder="N°" aria-label="Numéro du bouquet en place chez {{ lieu.nom }}">
         <button class="btn petit">Corriger</button>
+        {% if b and b.a_confirmer %}<button class="btn petit" name="confirmer" value="1" formnovalidate>C'est bon</button>{% endif %}
+        {% if b %}<button class="lien" name="vider" value="1" formnovalidate>Aucun bouquet ici</button>{% endif %}
       </form>
     </div>
   </li>

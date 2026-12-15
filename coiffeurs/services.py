@@ -26,6 +26,33 @@ def placer(session, emplacement_id: int, numero: int | None) -> None:
     if nouveau is not None:
         nouveau.statut, nouveau.emplacement, nouveau.a_confirmer = "en_place", emplacement, False
     session.commit()
+    _reporter_sur_la_tournee_ouverte(session, emplacement, nouveau)
+
+
+def confirmer(session, emplacement_id: int) -> None:
+    """Le bouquet affiché à cet emplacement est bien le bon : on retire « à confirmer »."""
+    emplacement = session.get(Emplacement, emplacement_id)
+    for b in emplacement.bouquets:
+        b.a_confirmer = False
+    session.commit()
+
+
+def _reporter_sur_la_tournee_ouverte(session, emplacement, bouquet) -> None:
+    """La tournée en préparation doit reprendre ce qui est réellement en place."""
+    tournee = tournee_ouverte(session)
+    if tournee is None:
+        return
+    touche = False
+    for a in tournee.arrets:
+        for m in a.mouvements:
+            if m.emplacement_id == emplacement.id and m.statut != "realise":
+                m.bouquet_repris = bouquet
+                touche = True
+            elif bouquet is not None and m.bouquet_repris_id == bouquet.id:
+                m.bouquet_repris = None                 # il a quitté cet autre emplacement
+                touche = True
+    if touche:
+        replanifier(session, tournee)
 
 
 # ---------------------------------------------------------------- tournées
