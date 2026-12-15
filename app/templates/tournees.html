@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block contenu %}
+<h1>Tournées</h1>
+{% if erreur %}<p class="alerte" role="alert">{{ erreur }}</p>{% endif %}
+{% if ouverte %}
+<div class="ligne encours">
+  <div class="corps">
+    <strong>Tournée {{ ouverte.numero }}</strong> · {{ ouverte.date|date_fr }}
+    <div class="sous">{{ "Validée, à clôturer après la livraison" if ouverte.statut == "validee" else "En préparation" }}</div>
+    <div class="rangee">
+      {% if ouverte.statut == "validee" %}
+      <a class="btn" href="/f/{{ ouverte.token }}">Feuille de route</a>
+      <a class="btn clair" href="/tournees/{{ ouverte.id }}/cloture">Clôturer</a>
+      {% else %}
+      <a class="btn" href="/tournees/{{ ouverte.id }}/swipe">Continuer la validation</a>
+      {% endif %}
+      <a class="btn clair" href="/tournees/{{ ouverte.id }}">Arrêts</a>
+    </div>
+  </div>
+</div>
+{% else %}
+<form method="post" action="/tournees" class="ligne">
+  <div class="corps">
+    <label for="date"><strong>Préparer la prochaine tournée</strong></label>
+    <div class="rangee">
+      <input id="date" type="date" name="date" value="{{ aujourdhui }}" required style="width:auto">
+      <button class="btn">Préparer</button>
+    </div>
+  </div>
+</form>
+{% endif %}
+<h2>Historique</h2>
+<ul class="liste">
+{% for t in tournees if t.statut == "cloturee" %}
+  <li class="ligne"><div class="corps"><strong>Tournée {{ t.numero }}</strong> · {{ t.date|date_fr(false) }}
+    <span class="sous">· {{ pluriel(t.arrets|length, "arrêt") }}</span>
+    {% if t.numero > 12 %}<div><a href="/f/{{ t.token }}">Feuille de route</a></div>{% endif %}</div></li>
+{% endfor %}
+</ul>
+{% endblock %}

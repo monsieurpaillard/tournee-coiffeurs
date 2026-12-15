@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% from "_bouquet.html" import vignette %}
+{% block contenu %}
+<h1>État des lieux</h1>
+<p class="sous">Le bouquet en place chez chaque client. Corrige une ligne en tapant le bon numéro.</p>
+{% if erreur %}<p class="alerte" role="alert">{{ erreur }}</p>{% endif %}
+{% for dj, titre in [("matin", "Matin"), ("aprem", "Après-midi")] %}
+<h2>{{ titre }}</h2>
+<ul class="liste">
+{% for lieu in lieux if lieu.demi_journee == dj %}
+  {% for e in lieu.emplacements %}
+  {% set b = e.bouquets[0] if e.bouquets else none %}
+  <li class="ligne" id="e{{ e.id }}">
+    {{ vignette(b) }}
+    <div class="corps">
+      <strong>{{ lieu.nom }}</strong>{% if e.libelle %} <span class="sous">· {{ e.libelle }}</span>{% endif %}
+      <div class="{{ 'attention' if not b or b.a_confirmer else '' }}">
+        {% if b %}{{ b.libelle }}{% if b.a_confirmer %} <span class="badge">à confirmer</span>{% endif %}
+        {% else %}Aucun bouquet <span class="badge">à confirmer</span>{% endif %}
+      </div>
+      <form method="post" action="/etat/{{ e.id }}" class="rangee">
+        <input name="numero" inputmode="numeric" pattern="[0-9]*" placeholder="N°" aria-label="Numéro du bouquet en place chez {{ lieu.nom }}">
+        <button class="btn petit">Corriger</button>
+      </form>
+    </div>
+  </li>
+  {% endfor %}
+{% endfor %}
+</ul>
+{% endfor %}
+{% endblock %}

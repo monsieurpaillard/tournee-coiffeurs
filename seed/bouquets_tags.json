@@ -1,0 +1,558 @@
+{
+ "1": {
+  "couleurs": [
+   "rouge",
+   "rose"
+  ],
+  "forme": "touffu",
+  "saison": "toutes"
+ },
+ "2": {
+  "couleurs": [
+   "rose",
+   "blanc"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "3": {
+  "couleurs": [
+   "blanc"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "4": {
+  "couleurs": [
+   "blanc"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "5": {
+  "couleurs": [
+   "blanc"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "6": {
+  "couleurs": [
+   "rose",
+   "orange"
+  ],
+  "forme": "touffu",
+  "saison": "toutes"
+ },
+ "7": {
+  "couleurs": [
+   "blanc"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "8": {
+  "couleurs": [
+   "rose",
+   "orange"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "9": {
+  "couleurs": [
+   "rose",
+   "violet"
+  ],
+  "forme": "touffu",
+  "saison": "toutes"
+ },
+ "10": {
+  "couleurs": [
+   "rose"
+  ],
+  "forme": "touffu",
+  "saison": "toutes"
+ },
+ "11": {
+  "couleurs": [
+   "rose",
+   "rouge",
+   "vert"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "12": {
+  "couleurs": [
+   "blanc"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "13": {
+  "couleurs": [
+   "blanc"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "14": {
+  "couleurs": [
+   "blanc"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "15": {
+  "couleurs": [
+   "blanc",
+   "vert"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "16": {
+  "couleurs": [
+   "blanc"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "17": {
+  "couleurs": [
+   "jaune",
+   "orange",
+   "vert"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "18": {
+  "couleurs": [
+   "rose",
+   "blanc"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "19": {
+  "couleurs": [
+   "blanc",
+   "orange"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "20": {
+  "couleurs": [
+   "blanc",
+   "rose"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "21": {
+  "couleurs": [
+   "blanc",
+   "orange"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "22": {
+  "couleurs": [
+   "blanc"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "23": {
+  "couleurs": [
+   "violet",
+   "rose"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "24": {
+  "couleurs": [
+   "rouge"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "25": {
+  "couleurs": [
+   "rose",
+   "violet"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "26": {
+  "couleurs": [
+   "blanc"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "27": {
+  "couleurs": [
+   "rose",
+   "orange"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "28": {
+  "couleurs": [
+   "rose"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "29": {
+  "couleurs": [
+   "jaune",
+   "orange",
+   "blanc"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "30": {
+  "couleurs": [
+   "blanc",
+   "orange"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "31": {
+  "couleurs": [
+   "blanc"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "32": {
+  "couleurs": [
+   "orange",
+   "violet",
+   "rose"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "33": {
+  "couleurs": [
+   "rouge",
+   "rose"
+  ],
+  "forme": "touffu",
+  "saison": "toutes"
+ },
+ "34": {
+  "couleurs": [
+   "orange",
+   "jaune"
+  ],
+  "forme": "touffu",
+  "saison": "toutes"
+ },
+ "35": {
+  "couleurs": [
+   "jaune",
+   "orange",
+   "blanc"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "36": {
+  "couleurs": [
+   "rouge",
+   "orange"
+  ],
+  "forme": "touffu",
+  "saison": "toutes"
+ },
+ "37": {
+  "couleurs": [
+   "jaune",
+   "blanc"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "38": {
+  "couleurs": [
+   "violet",
+   "rose",
+   "rouge"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "39": {
+  "couleurs": [
+   "rose",
+   "vert"
+  ],
+  "forme": "touffu",
+  "saison": "toutes"
+ },
+ "40": {
+  "couleurs": [
+   "jaune",
+   "vert",
+   "blanc"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "41": {
+  "couleurs": [
+   "rose",
+   "vert"
+  ],
+  "forme": "rond_360",
+  "saison": "toutes"
+ },
+ "42": {
+  "couleurs": [
+   "rose",
+   "vert"
+  ],
+  "forme": "rond_360",
+  "saison": "toutes"
+ },
+ "43": {
+  "couleurs": [
+   "rose",
+   "vert",
+   "blanc"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "44": {
+  "couleurs": [
+   "blanc",
+   "vert"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "45": {
+  "couleurs": [
+   "rouge",
+   "orange"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "46": {
+  "couleurs": [
+   "blanc",
+   "violet",
+   "rose"
+  ],
+  "forme": "rond_360",
+  "saison": "toutes"
+ },
+ "47": {
+  "couleurs": [
+   "rose",
+   "orange",
+   "jaune"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "48": {
+  "couleurs": [
+   "orange",
+   "jaune"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "49": {
+  "couleurs": [
+   "rose",
+   "jaune"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "50": {
+  "couleurs": [
+   "rose",
+   "blanc"
+  ],
+  "forme": "rond_360",
+  "saison": "toutes"
+ },
+ "51": {
+  "couleurs": [
+   "blanc"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "52": {
+  "couleurs": [
+   "rose",
+   "blanc"
+  ],
+  "forme": "rond_360",
+  "saison": "toutes"
+ },
+ "53": {
+  "couleurs": [
+   "vert",
+   "blanc"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "54": {
+  "couleurs": [
+   "rose",
+   "vert",
+   "blanc"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "55": {
+  "couleurs": [
+   "orange",
+   "rose",
+   "blanc"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "56": {
+  "couleurs": [
+   "rose",
+   "orange",
+   "jaune",
+   "vert"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "57": {
+  "couleurs": [
+   "blanc",
+   "rose"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "58": {
+  "couleurs": [
+   "rose",
+   "violet"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "59": {
+  "couleurs": [
+   "vert",
+   "blanc"
+  ],
+  "forme": "rond_360",
+  "saison": "toutes"
+ },
+ "60": {
+  "couleurs": [
+   "rouge",
+   "rose"
+  ],
+  "forme": null,
+  "saison": "toutes"
+ },
+ "61": {
+  "couleurs": [
+   "blanc"
+  ],
+  "forme": "haut",
+  "saison": "toutes"
+ },
+ "62": {
+  "couleurs": [
+   "rouge",
+   "rose"
+  ],
+  "forme": null,
+  "saison": "noel"
+ },
+ "63": {
+  "couleurs": [
+   "rouge",
+   "blanc"
+  ],
+  "forme": null,
+  "saison": "noel"
+ },
+ "64": {
+  "couleurs": [
+   "rouge",
+   "blanc"
+  ],
+  "forme": null,
+  "saison": "noel"
+ },
+ "65": {
+  "couleurs": [
+   "rouge",
+   "violet"
+  ],
+  "forme": null,
+  "saison": "noel"
+ },
+ "66": {
+  "couleurs": [
+   "rouge"
+  ],
+  "forme": "haut",
+  "saison": "noel"
+ },
+ "67": {
+  "couleurs": [
+   "rouge",
+   "blanc"
+  ],
+  "forme": "haut",
+  "saison": "noel"
+ },
+ "68": {
+  "couleurs": [
+   "rouge",
+   "vert"
+  ],
+  "forme": "haut",
+  "saison": "noel"
+ },
+ "69": {
+  "couleurs": [
+   "rouge",
+   "vert"
+  ],
+  "forme": null,
+  "saison": "noel"
+ },
+ "70": {
+  "couleurs": [
+   "rouge"
+  ],
+  "forme": null,
+  "saison": "noel"
+ }
+}

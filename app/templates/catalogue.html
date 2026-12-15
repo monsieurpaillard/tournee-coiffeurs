@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% from "_bouquet.html" import vignette %}
+{% macro champs(b=none) %}
+  <fieldset><legend>Couleurs</legend>
+    {% for c in COULEURS %}<label class="puce"><input type="checkbox" name="couleurs" value="{{ c }}" {{ "checked" if b and c in b.couleurs }}> {{ c }}</label>{% endfor %}
+  </fieldset>
+  <div class="rangee">
+    <label>Forme <select name="forme"><option value="">—</option>{% for f in FORMES %}<option value="{{ f }}" {{ "selected" if b and b.forme == f }}>{{ LIBELLES_FORME[f] }}</option>{% endfor %}</select></label>
+    <label>Saison <select name="saison">{% for s in SAISONS %}<option value="{{ s }}" {{ "selected" if b and b.saison == s }}>{{ LIBELLES_SAISON[s] }}</option>{% endfor %}</select></label>
+  </div>
+  <label>Photo <input type="file" name="photo" accept="image/*" style="width:100%"></label>
+{% endmacro %}
+{% block contenu %}
+<h1>Catalogue</h1>
+<p class="sous">{{ pluriel(bouquets|length, "bouquet") }}. Touche un bouquet pour corriger ses étiquettes.</p>
+{% if erreur %}<p class="alerte" role="alert">{{ erreur }}</p>{% endif %}
+<details class="ligne bloc">
+  <summary><strong>Ajouter un bouquet</strong></summary>
+  <form method="post" action="/catalogue" enctype="multipart/form-data" class="fiche">
+    <label>Numéro <input name="numero" inputmode="numeric" pattern="[0-9]*" required style="width:90px"></label>
+    {{ champs() }}
+    <button class="btn">Ajouter</button>
+  </form>
+</details>
+<div class="grille">
+{% for b in bouquets %}
+  <details class="tuile" id="b{{ b.id }}">
+    <summary>
+      {{ vignette(b, "grande") }}
+      <strong>{{ b.libelle }}</strong>
+      <span class="sous">{% if b.statut == "en_place" and b.emplacement %}{{ b.emplacement.lieu.nom }}{% else %}à l'atelier{% endif %}</span>
+      <span class="sous">{{ b.couleurs|join(", ") }}{% if b.forme %} · {{ LIBELLES_FORME[b.forme] }}{% endif %}{% if b.saison != "toutes" %} · {{ LIBELLES_SAISON[b.saison] }}{% endif %}</span>
+    </summary>
+    <form method="post" action="/catalogue/{{ b.id }}" enctype="multipart/form-data" class="fiche">
+      {% if b.numero is none %}<label>Numéro <input name="numero" inputmode="numeric" pattern="[0-9]*" style="width:90px"></label>{% endif %}
+      {{ champs(b) }}
+      <button class="btn">Enregistrer</button>
+      <button class="lien" name="retirer" value="1">Retirer du catalogue (n'existe plus)</button>
+    </form>
+  </details>
+{% endfor %}
+</div>
+{% endblock %}

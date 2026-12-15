@@ -1,0 +1,90 @@
+{
+ "numerotes": {
+  "Dessange République": 60,
+  "Mona Coiffure": 70,
+  "Camille Albane Paris 4 Henri IV": 61,
+  "Camille Albane Monge": 15,
+  "Camille Albane Paris 13 Gobelins": 64,
+  "Camille Albane Paris 5 Saint-Germain": 62,
+  "Vog Coiffure Saint Dominique": 45,
+  "Camille Albane Paris 15 Félix Faure": 66,
+  "Camille Albane Saint-Cloud": 1,
+  "Dessange Paris 1 Saint-Honoré": 63,
+  "Camille Albane Paris 16 Mozart": 24,
+  "Camille Albane Paris 16 Rémusat": 67,
+  "Salon Beaulieu": 68,
+  "Camille Albane Paris 17 Pierre Demours": 69
+ },
+ "sans_numero": [
+  {
+   "lieu": "Camille Albane Roquette",
+   "emplacement": 0,
+   "nom": "Bouquet de Noël sans numéro (Roquette)",
+   "saison": "noel",
+   "couleurs": [
+    "rouge"
+   ]
+  },
+  {
+   "lieu": "Camille Albane Nation",
+   "emplacement": 0,
+   "nom": "Bouquet de Noël sans numéro (Nation)",
+   "saison": "noel",
+   "couleurs": [
+    "rouge"
+   ]
+  },
+  {
+   "lieu": "Toni & Guy Passy",
+   "emplacement": 0,
+   "nom": "Bouquet violet et vert sans numéro",
+   "saison": "toutes",
+   "couleurs": [
+    "violet",
+    "vert"
+   ]
+  },
+  {
+   "lieu": "Le Courcelles Coiffure",
+   "emplacement": 0,
+   "nom": "Bouquet automne sans numéro",
+   "saison": "automne",
+   "couleurs": []
+  },
+  {
+   "lieu": "Dessange Paris 15 Saint-Charles",
+   "emplacement": 0,
+   "nom": "Bouquet inconnu (Saint-Charles)",
+   "saison": "toutes",
+   "couleurs": []
+  },
+  {
+   "lieu": "Dessange Levallois",
+   "emplacement": 0,
+   "nom": "Bouquet inconnu (Levallois)",
+   "saison": "toutes",
+   "couleurs": []
+  },
+  {
+   "lieu": "Castalie",
+   "emplacement": 0,
+   "nom": "Bouquet inconnu (Castalie, hall)",
+   "saison": "toutes",
+   "couleurs": []
+  },
+  {
+   "lieu": "Castalie",
+   "emplacement": 1,
+   "nom": "Bouquet inconnu (Castalie, accueil)",
+   "saison": "toutes",
+   "couleurs": []
+  },
+  {
+   "lieu": "Castalie",
+   "emplacement": 2,
+   "nom": "Bouquet inconnu (Castalie, bureau)",
+   "saison": "toutes",
+   "couleurs": []
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% from "_bouquet.html" import vignette %}
+{% block titre %}Feuille de route tournée {{ t.numero }}{% endblock %}
+{% block classe %}feuille{% endblock %}
+{% block nav %}{% endblock %}
+{% macro noms(bouquets) %}{% for b in bouquets %}{{ b.libelle }}{{ ", " if not loop.last }}{% else %}rien{% endfor %}{% endmacro %}
+{% block contenu %}
+<h1>Feuille de route tournée {{ t.numero }}</h1>
+<p class="date">{{ t.date|date_fr }}</p>
+{% if t.statut == "brouillon" %}<p class="alerte">Brouillon : la tournée n'est pas encore entièrement validée.</p>{% endif %}
+<p class="noprint"><a class="btn clair" href="/f/{{ t.token }}.pdf">Télécharger le PDF</a></p>
+
+{% for dj in demi_journees %}
+<section>
+  <h2 class="demi">{{ dj.nom }}</h2>
+  {% for p in dj.passages if p.depart %}
+  <div class="chargement">
+    <strong>{{ f.titre_amene(p.emporter|length) }}</strong>
+    <div class="bande">{% for b in p.emporter %}<figure>{{ vignette(b) }}<figcaption>{{ b.numero if b.numero is not none else "s. n°" }}</figcaption></figure>{% endfor %}</div>
+  </div>
+  {% endfor %}
+  <p><strong>Ramène au bureau en fin de demi-journée :</strong> {{ noms(dj.retour) }}</p>
+
+  <ol class="arrets">
+  {% for a in dj.arrets %}
+    {% if a.passage %}
+    <li class="stock">
+      <strong>↻ Repasser au stock avant {{ a.lieu }}</strong>
+      <div>Déposer : {{ noms(a.passage.deposer) }}</div>
+      <div>Emporter : {{ noms(a.passage.emporter) }}</div>
+    </li>
+    {% endif %}
+    <li class="arret">
+      <h3>{{ a.ordre }}. {{ a.lieu }}</h3>
+      {% if a.adresse %}<p class="sous"><a href="https://www.google.com/maps/search/?api=1&query={{ (a.lieu ~ ' ' ~ a.adresse)|urlencode }}">{{ a.adresse }}</a></p>{% endif %}
+      {% for l in a.lignes %}
+      <div class="mouvement">
+        {% if l.amene %}{{ vignette(l.amene) }}{% endif %}
+        <div>
+          {% if l.emplacement %}<strong>{{ l.emplacement }}</strong><br>{% endif %}
+          {% if l.consigne %}<span class="sous">{{ l.consigne }}</span><br>{% endif %}
+          {% if l.laisse %}Laisser le bouquet en place.
+          {% else %}
+            {% if l.amene %}<span class="{{ 'gras' if l.du_stock else '' }}">Amène {{ l.amene.libelle }}</span> <span class="sous">({{ l.provenance }})</span>
+            {% else %}<span class="attention">Aucun bouquet à poser</span>{% endif %}
+            <br>Récupère {{ l.recupere.libelle if l.recupere else "rien" }}
+          {% endif %}
+        </div>
+      </div>
+      {% endfor %}
+    </li>
+  {% endfor %}
+  </ol>
+</section>
+{% endfor %}
+
+<section class="qualite">
+  <h2 class="demi">Check List contrôle qualité livraison</h2>
+  <p><strong>{{ f.INTRO_QUALITE[0] }}</strong><br><strong>{{ f.INTRO_QUALITE[1] }}</strong></p>
+  <p><strong>Petit rappel liminaire :</strong><br>{{ f.RAPPEL[0] }}</p>
+  <ul>{% for ligne in f.RAPPEL[1] %}<li>{{ ligne }}</li>{% endfor %}</ul>
+  <p><strong>{{ f.AVANT_CLIENT }}</strong></p>
+  {% for titre, lignes in f.CHECKLIST %}
+  <h3>{{ titre }}</h3>
+  {% for ligne in lignes %}<p class="{{ '' if ligne.startswith('☐') or ligne.startswith('✔') else 'gras' }}">{{ ligne }}</p>{% endfor %}
+  {% endfor %}
+  {% if contacts %}
+  <h3>Numéros à contacter en cours de tournée pour toute question :</h3>
+  {% for nom, numero in contacts %}<p>{{ nom }} <a href="tel:{{ numero|replace(' ', '') }}">{{ numero }}</a></p>{% endfor %}
+  {% endif %}
+</section>
+{% endblock %}

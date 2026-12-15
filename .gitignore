@@ -1,0 +1,6 @@
+__pycache__/
+.env
+.superpowers/
+local.db
+app/static/photos/
+.pytest_cache/

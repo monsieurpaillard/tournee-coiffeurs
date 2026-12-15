@@ -1,0 +1,466 @@
+[
+ {
+  "nom": "Dessange République",
+  "type": "salon",
+  "adresse": "6 Avenue de la République",
+  "ville": "75011 Paris",
+  "client_final": "3PR Sarl",
+  "gouts_texte": "N'aime pas les fleurs trop foncées / aime les couleurs gaies",
+  "aime": [
+   "rose",
+   "orange",
+   "jaune"
+  ],
+  "evite": [],
+  "forme_aimee": null,
+  "frequence": 1,
+  "ordre": 1,
+  "demi_journee": "matin",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Camille Albane Roquette",
+  "type": "salon",
+  "adresse": "89 Rue de la Roquette",
+  "ville": "75011 Paris",
+  "client_final": "ZA Voltaire",
+  "gouts_texte": "",
+  "aime": [],
+  "evite": [],
+  "forme_aimee": null,
+  "frequence": 1,
+  "ordre": 2,
+  "demi_journee": "matin",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Camille Albane Nation",
+  "type": "salon",
+  "adresse": "7 Boulevard de Charonne",
+  "ville": "75011 Paris",
+  "client_final": "Wish Nation",
+  "gouts_texte": "",
+  "aime": [],
+  "evite": [],
+  "forme_aimee": null,
+  "frequence": 1,
+  "ordre": 3,
+  "demi_journee": "matin",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Mona Coiffure",
+  "type": "salon",
+  "adresse": "1 bis rue Fabre d'Églant",
+  "ville": "75012 Paris",
+  "client_final": "",
+  "gouts_texte": "Bouquet graphique / arty",
+  "aime": [],
+  "evite": [],
+  "forme_aimee": "graphique",
+  "frequence": 1,
+  "ordre": 4,
+  "demi_journee": "matin",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Camille Albane Paris 4 Henri IV",
+  "type": "salon",
+  "adresse": "4 Bd Henri IV",
+  "ville": "75004 Paris",
+  "client_final": "Philippe Patusco / Chamazo Holding",
+  "gouts_texte": "Aime le blanc",
+  "aime": [
+   "blanc"
+  ],
+  "evite": [],
+  "forme_aimee": null,
+  "frequence": 1,
+  "ordre": 5,
+  "demi_journee": "matin",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Camille Albane Monge",
+  "type": "salon",
+  "adresse": "46 Rue Monge",
+  "ville": "75005 Paris",
+  "client_final": "",
+  "gouts_texte": "Bouquets frais et gais",
+  "aime": [],
+  "evite": [],
+  "forme_aimee": null,
+  "frequence": 1,
+  "ordre": 6,
+  "demi_journee": "matin",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Camille Albane Paris 13 Gobelins",
+  "type": "salon",
+  "adresse": "62 Av. des Gobelins",
+  "ville": "75013 Paris",
+  "client_final": "Philippe Patusco / Chamazo Holding",
+  "gouts_texte": "",
+  "aime": [],
+  "evite": [],
+  "forme_aimee": null,
+  "frequence": 1,
+  "ordre": 7,
+  "demi_journee": "matin",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Camille Albane Paris 5 Saint-Germain",
+  "type": "salon",
+  "adresse": "88 Bd Saint-Germain",
+  "ville": "75005 Paris",
+  "client_final": "Philippe Patusco / Chamazo Holding",
+  "gouts_texte": "Aime la couleur et le changement",
+  "aime": [
+   "rose",
+   "orange",
+   "jaune",
+   "rouge",
+   "violet"
+  ],
+  "evite": [],
+  "forme_aimee": null,
+  "frequence": 1,
+  "ordre": 8,
+  "demi_journee": "matin",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Vog Coiffure Saint Dominique",
+  "type": "salon",
+  "adresse": "110 Rue Saint-Dominique",
+  "ville": "75007 Paris",
+  "client_final": "",
+  "gouts_texte": "Bouquet coloré",
+  "aime": [
+   "rose",
+   "orange",
+   "jaune",
+   "rouge",
+   "violet"
+  ],
+  "evite": [],
+  "forme_aimee": null,
+  "frequence": 1,
+  "ordre": 9,
+  "demi_journee": "matin",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Camille Albane Paris 15 Félix Faure",
+  "type": "salon",
+  "adresse": "40 Av. Félix Faure",
+  "ville": "75015 Paris",
+  "client_final": "Philippe Patusco / Chamazo Holding",
+  "gouts_texte": "Fleurs de saison / Pas de pastel / pas d'hortensia si pas la saison (et n'aime pas trop cette fleur) / bouquet un peu touffu et éparse / violet et orange",
+  "aime": [
+   "violet",
+   "orange"
+  ],
+  "evite": [],
+  "forme_aimee": "touffu",
+  "frequence": 1,
+  "ordre": 10,
+  "demi_journee": "matin",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Dessange Paris 15 Saint-Charles",
+  "type": "salon",
+  "adresse": "135 Rue Saint-Charles",
+  "ville": "75015 Paris",
+  "client_final": "Philippe Patusco / Chamazo Holding",
+  "gouts_texte": "Bouquet 360 / Pas de jaune / Blanc en hiver mais coloré au printemps-été / Aime le rose et le multicolore et bouquet vert bourrienne Bon Marché / bouquet rond 360 pastel comme Levallois",
+  "aime": [
+   "rose"
+  ],
+  "evite": [
+   "jaune"
+  ],
+  "forme_aimee": "rond_360",
+  "frequence": 1,
+  "ordre": 11,
+  "demi_journee": "matin",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Castalie",
+  "type": "autre",
+  "adresse": "63bis Rue de Sèvres",
+  "ville": "92100 Boulogne-Billancourt",
+  "client_final": "Castalie",
+  "gouts_texte": "",
+  "aime": [],
+  "evite": [],
+  "forme_aimee": null,
+  "frequence": 1,
+  "ordre": 12,
+  "demi_journee": "aprem",
+  "emplacements": [
+   {
+    "libelle": "Hall",
+    "consigne": "À déposer dans le hall en arrivant à gauche (récupérer le bouquet actuel)."
+   },
+   {
+    "libelle": "Accueil du 4e",
+    "consigne": "Monter dans les bureaux de Castalie au 4e et déposer à l'accueil sous le logo Castalie entre les deux canapés (récupérer le bouquet actuel)."
+   },
+   {
+    "libelle": "Bureau de Thibault Lamarque",
+    "consigne": "À déposer dans le bureau de Thibault Lamarque (à droite au bout du couloir / demander sa secrétaire Caroline). Si besoin, appeler le contact Castalie indiqué en fin de feuille."
+   }
+  ]
+ },
+ {
+  "nom": "Camille Albane Saint-Cloud",
+  "type": "salon",
+  "adresse": "20 Bd de la République",
+  "ville": "92210 Saint-Cloud",
+  "client_final": "Philippe Patusco / Chamazo Holding",
+  "gouts_texte": "",
+  "aime": [],
+  "evite": [],
+  "forme_aimee": null,
+  "frequence": 1,
+  "ordre": 13,
+  "demi_journee": "aprem",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Dessange Paris 1 Saint-Honoré",
+  "type": "salon",
+  "adresse": "6 Rue du Chevalier de Saint-George",
+  "ville": "75001 Paris",
+  "client_final": "Philippe Patusco / Chamazo Holding",
+  "gouts_texte": "Mettre de la couleur et de la hauteur ! Orange blanc et touffu (cf bouquet coloré Felix Faure) / bouquet rond 360 pastel comme Levallois",
+  "aime": [
+   "orange",
+   "blanc"
+  ],
+  "evite": [],
+  "forme_aimee": "haut",
+  "frequence": 1,
+  "ordre": 14,
+  "demi_journee": "aprem",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Camille Albane Paris 16 Mozart",
+  "type": "salon",
+  "adresse": "119 Av. Mozart",
+  "ville": "75016 Paris",
+  "client_final": "Philippe Patusco / Chamazo Holding",
+  "gouts_texte": "",
+  "aime": [],
+  "evite": [],
+  "forme_aimee": null,
+  "frequence": 1,
+  "ordre": 15,
+  "demi_journee": "aprem",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Camille Albane Paris 16 Rémusat",
+  "type": "salon",
+  "adresse": "16 Rue de Rémusat",
+  "ville": "75016 Paris",
+  "client_final": "Philippe Patusco / Chamazo Holding",
+  "gouts_texte": "Bouquet 360 en vitrine",
+  "aime": [],
+  "evite": [],
+  "forme_aimee": "rond_360",
+  "frequence": 1,
+  "ordre": 16,
+  "demi_journee": "aprem",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Toni & Guy Passy",
+  "type": "salon",
+  "adresse": "3 Rue De La Pompe",
+  "ville": "75016 Paris",
+  "client_final": "",
+  "gouts_texte": "Tons jaunes et blanc en avril",
+  "aime": [
+   "jaune",
+   "blanc"
+  ],
+  "evite": [],
+  "forme_aimee": null,
+  "frequence": 1,
+  "ordre": 17,
+  "demi_journee": "aprem",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Salon Beaulieu",
+  "type": "salon",
+  "adresse": "23 Avenue Raymond Poincaré",
+  "ville": "75016 Paris",
+  "client_final": "Catherine Beaulieu",
+  "gouts_texte": "",
+  "aime": [],
+  "evite": [],
+  "forme_aimee": null,
+  "frequence": 1,
+  "ordre": 18,
+  "demi_journee": "aprem",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Camille Albane Paris 17 Pierre Demours",
+  "type": "salon",
+  "adresse": "8 Rue Pierre Demours",
+  "ville": "75017 Paris",
+  "client_final": "Philippe Patusco / Chamazo Holding",
+  "gouts_texte": "Aucune préférence",
+  "aime": [],
+  "evite": [],
+  "forme_aimee": null,
+  "frequence": 1,
+  "ordre": 19,
+  "demi_journee": "aprem",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Le Courcelles Coiffure",
+  "type": "salon",
+  "adresse": "4 Boulevard de Courcelles",
+  "ville": "75017 Paris",
+  "client_final": "FY Team",
+  "gouts_texte": "Aime les fleurs de saison / Orange",
+  "aime": [
+   "orange"
+  ],
+  "evite": [],
+  "forme_aimee": null,
+  "frequence": 1,
+  "ordre": 20,
+  "demi_journee": "aprem",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ },
+ {
+  "nom": "Dessange Levallois",
+  "type": "salon",
+  "adresse": "31 rue du Président Wilson",
+  "ville": "92300 Levallois-Perret",
+  "client_final": "Philippe Patusco / Chamazo Holding",
+  "gouts_texte": "Bouquet rond 360 / couleurs pastels / changement tous les deux mois",
+  "aime": [
+   "rose",
+   "blanc"
+  ],
+  "evite": [],
+  "forme_aimee": "rond_360",
+  "frequence": 2,
+  "ordre": 21,
+  "demi_journee": "aprem",
+  "emplacements": [
+   {
+    "libelle": "",
+    "consigne": ""
+   }
+  ]
+ }
+]

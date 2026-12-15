@@ -1,0 +1,1148 @@
+[
+ {
+  "bouquet": 1,
+  "tournee": 1,
+  "salon": "Camille Albane Paris 16 Mozart",
+  "brut": "Camille Albane 119 Av. Mozart, 75016 Paris"
+ },
+ {
+  "bouquet": 1,
+  "tournee": 2,
+  "salon": "Camille Albane Paris 15 Félix Faure",
+  "brut": "Camille Albane 40 Av. Félix Faure, 75015 Paris (fleurs de saison)"
+ },
+ {
+  "bouquet": 1,
+  "tournee": 3,
+  "salon": "Dessange République",
+  "brut": "Dessange république"
+ },
+ {
+  "bouquet": 1,
+  "tournee": 12,
+  "salon": "Camille Albane Paris 5 Saint-Germain",
+  "brut": "Saint Germain"
+ },
+ {
+  "bouquet": 2,
+  "tournee": 1,
+  "salon": "Camille Albane Paris 15 Félix Faure",
+  "brut": "Camille Albane 40 Av. Félix Faure, 75015 Paris (fleurs de saison)"
+ },
+ {
+  "bouquet": 2,
+  "tournee": 2,
+  "salon": "Camille Albane Paris 13 Gobelins",
+  "brut": "Camille Albane Gobelins"
+ },
+ {
+  "bouquet": 2,
+  "tournee": 9,
+  "salon": "Dessange République",
+  "brut": "Dessange Republique"
+ },
+ {
+  "bouquet": 3,
+  "tournee": 2,
+  "salon": "Camille Albane Roquette",
+  "brut": "Essai Roquette"
+ },
+ {
+  "bouquet": 3,
+  "tournee": 4,
+  "salon": "Dessange Paris 15 Saint-Charles",
+  "brut": "Dessange 135 Rue St Charles, 75015 Paris"
+ },
+ {
+  "bouquet": 3,
+  "tournee": 5,
+  "salon": "Camille Albane Paris 4 Henri IV",
+  "brut": "Camille Albane 4 Bd Henri IV, 75004 Paris"
+ },
+ {
+  "bouquet": 3,
+  "tournee": 6,
+  "salon": "Camille Albane Paris 15 Félix Faure",
+  "brut": "Camille Albane Felix Faure"
+ },
+ {
+  "bouquet": 4,
+  "tournee": 1,
+  "salon": "Camille Albane Paris 4 Henri IV",
+  "brut": "Camille Albane 4 Bd Henri IV, 75004 Paris (aiment le blanc)"
+ },
+ {
+  "bouquet": 4,
+  "tournee": 2,
+  "salon": "Camille Albane Saint-Cloud",
+  "brut": "Camille Albane 20 Bd de la République, 92210 Saint-Cloud"
+ },
+ {
+  "bouquet": 4,
+  "tournee": 4,
+  "salon": "Salon Beaulieu",
+  "brut": "Salon Debeaulieu"
+ },
+ {
+  "bouquet": 5,
+  "tournee": 1,
+  "salon": "Camille Albane Paris 5 Saint-Germain",
+  "brut": "Camille Albane 88 Bd Saint-Germain, 75005 Paris (aime la couleur et le changement)"
+ },
+ {
+  "bouquet": 5,
+  "tournee": 2,
+  "salon": "Camille Albane Paris 4 Henri IV",
+  "brut": "Camille Albane 4 Bd Henri IV, 75004 Paris"
+ },
+ {
+  "bouquet": 5,
+  "tournee": 7,
+  "salon": "Camille Albane Paris 4 Henri IV",
+  "brut": "Camille Albane Henri 4"
+ },
+ {
+  "bouquet": 6,
+  "tournee": 1,
+  "salon": "Dessange Paris 1 Saint-Honoré",
+  "brut": "Dessange 6 Rue Du Chevalier De St Georges, 75001 Paris - mettre de la couleur et de la hauteur !"
+ },
+ {
+  "bouquet": 6,
+  "tournee": 2,
+  "salon": "Camille Albane Paris 16 Mozart",
+  "brut": "Camille Albane 119 Av. Mozart, 75016 Paris"
+ },
+ {
+  "bouquet": 6,
+  "tournee": 5,
+  "salon": "Dessange République",
+  "brut": "Dessange République"
+ },
+ {
+  "bouquet": 6,
+  "tournee": 6,
+  "salon": "Camille Albane Roquette",
+  "brut": "Camille Albane Roquette"
+ },
+ {
+  "bouquet": 6,
+  "tournee": 7,
+  "salon": "Camille Albane Nation",
+  "brut": "Camille Albane Nation"
+ },
+ {
+  "bouquet": 6,
+  "tournee": 8,
+  "salon": "Camille Albane Paris 13 Gobelins",
+  "brut": "Camille Albane Gobelins"
+ },
+ {
+  "bouquet": 6,
+  "tournee": 9,
+  "salon": "Camille Albane Paris 5 Saint-Germain",
+  "brut": "Camille Albane Saint Germain"
+ },
+ {
+  "bouquet": 6,
+  "tournee": 10,
+  "salon": "Vog Coiffure Saint Dominique",
+  "brut": "Vog Coiffure"
+ },
+ {
+  "bouquet": 6,
+  "tournee": 11,
+  "salon": "Camille Albane Paris 16 Rémusat",
+  "brut": "Rémusat"
+ },
+ {
+  "bouquet": 7,
+  "tournee": 6,
+  "salon": "Camille Albane Roquette",
+  "brut": "Camille Albane Roquette"
+ },
+ {
+  "bouquet": 8,
+  "tournee": 4,
+  "salon": "Camille Albane Paris 16 Mozart",
+  "brut": "Camille Albane 119 Av. Mozart, 75016 Paris"
+ },
+ {
+  "bouquet": 8,
+  "tournee": 5,
+  "salon": "Camille Albane Saint-Cloud",
+  "brut": "Camille Albane Saint-Cloud"
+ },
+ {
+  "bouquet": 8,
+  "tournee": 7,
+  "salon": "Camille Albane Monge",
+  "brut": "Camille Albane Monge"
+ },
+ {
+  "bouquet": 8,
+  "tournee": 8,
+  "salon": "Vog Coiffure Saint Dominique",
+  "brut": "Vog Coiffure"
+ },
+ {
+  "bouquet": 9,
+  "tournee": 1,
+  "salon": "Camille Albane Paris 17 Pierre Demours",
+  "brut": "Camille Albane 8 Rue Pierre Demours, 75017 Paris (aucune préférence)"
+ },
+ {
+  "bouquet": 9,
+  "tournee": 2,
+  "salon": "Dessange Paris 15 Saint-Charles",
+  "brut": "Dessange 135 Rue St Charles, 75015 Paris"
+ },
+ {
+  "bouquet": 9,
+  "tournee": 3,
+  "salon": "Camille Albane Paris 15 Félix Faure",
+  "brut": "Camille Albane 40 Av. Félix Faure, 75015 Paris (fleurs de saison)"
+ },
+ {
+  "bouquet": 9,
+  "tournee": 4,
+  "salon": "Camille Albane Paris 5 Saint-Germain",
+  "brut": "Camille Albane 88 Bd Saint-Germain, 75005 Paris"
+ },
+ {
+  "bouquet": 9,
+  "tournee": 5,
+  "salon": "Vog Coiffure Saint Dominique",
+  "brut": "Vog Coiffure"
+ },
+ {
+  "bouquet": 9,
+  "tournee": 10,
+  "salon": "Camille Albane Roquette",
+  "brut": "Camille Albane Roquette"
+ },
+ {
+  "bouquet": 9,
+  "tournee": 11,
+  "salon": "Camille Albane Nation",
+  "brut": "Camille Albane Nation"
+ },
+ {
+  "bouquet": 10,
+  "tournee": 1,
+  "salon": "Camille Albane Saint-Cloud",
+  "brut": "Camille Albane 20 Bd de la République, 92210 Saint-Cloud"
+ },
+ {
+  "bouquet": 10,
+  "tournee": 2,
+  "salon": "Camille Albane Nation",
+  "brut": "Coiffeur Nation"
+ },
+ {
+  "bouquet": 10,
+  "tournee": 3,
+  "salon": "Camille Albane Saint-Cloud",
+  "brut": "Camille Albane 20 Bd de la République, 92210 Saint-Cloud"
+ },
+ {
+  "bouquet": 10,
+  "tournee": 4,
+  "salon": "Camille Albane Roquette",
+  "brut": "Camille Albane Roquette"
+ },
+ {
+  "bouquet": 10,
+  "tournee": 5,
+  "salon": "Camille Albane Nation",
+  "brut": "Camille Albane Nation"
+ },
+ {
+  "bouquet": 10,
+  "tournee": 6,
+  "salon": "Camille Albane Monge",
+  "brut": "Camille Albane Rue Monge"
+ },
+ {
+  "bouquet": 10,
+  "tournee": 7,
+  "salon": "Camille Albane Paris 13 Gobelins",
+  "brut": "Camille Albane Gobelins"
+ },
+ {
+  "bouquet": 11,
+  "tournee": 3,
+  "salon": "Camille Albane Paris 16 Mozart",
+  "brut": "Camille Albane paris 16 Mozart"
+ },
+ {
+  "bouquet": 11,
+  "tournee": 4,
+  "salon": "Dessange Paris 1 Saint-Honoré",
+  "brut": "Dessange, 6 rue du Chevalier saint Georges, 75001"
+ },
+ {
+  "bouquet": 11,
+  "tournee": 5,
+  "salon": "Camille Albane Paris 17 Pierre Demours",
+  "brut": "Camille Albane Paris 17 Demours"
+ },
+ {
+  "bouquet": 11,
+  "tournee": 8,
+  "salon": "Dessange République",
+  "brut": "Dessange Republique"
+ },
+ {
+  "bouquet": 11,
+  "tournee": 9,
+  "salon": "Camille Albane Roquette",
+  "brut": "Camille Albane Roquette"
+ },
+ {
+  "bouquet": 11,
+  "tournee": 10,
+  "salon": "Camille Albane Nation",
+  "brut": "Camille Albane Nation"
+ },
+ {
+  "bouquet": 12,
+  "tournee": 1,
+  "salon": "Camille Albane Paris 16 Rémusat",
+  "brut": "Camille Albane 16 Rue de Rémusat, 75016 Paris"
+ },
+ {
+  "bouquet": 12,
+  "tournee": 2,
+  "salon": "Dessange République",
+  "brut": "Dessange République"
+ },
+ {
+  "bouquet": 12,
+  "tournee": 4,
+  "salon": "Camille Albane Paris 4 Henri IV",
+  "brut": "Camille Albane 4 Bd Henri IV, 75004 Paris"
+ },
+ {
+  "bouquet": 12,
+  "tournee": 5,
+  "salon": "Camille Albane Monge",
+  "brut": "Camille Albane Monge"
+ },
+ {
+  "bouquet": 12,
+  "tournee": 6,
+  "salon": "Camille Albane Paris 13 Gobelins",
+  "brut": "Camille Albane Paris 13 Gobelins"
+ },
+ {
+  "bouquet": 14,
+  "tournee": 1,
+  "salon": "Dessange Paris 15 Saint-Charles",
+  "brut": "Dessange 135 Rue St Charles, 75015 Paris"
+ },
+ {
+  "bouquet": 14,
+  "tournee": 2,
+  "salon": "Camille Albane Paris 4 Henri IV",
+  "brut": "Camille Albane 4 Bd Henri IV, 75004 Paris (aiment le blanc)"
+ },
+ {
+  "bouquet": 14,
+  "tournee": 3,
+  "salon": "Camille Albane Roquette",
+  "brut": "Camille Albane Roquette"
+ },
+ {
+  "bouquet": 15,
+  "tournee": 11,
+  "salon": "Camille Albane Paris 4 Henri IV",
+  "brut": "Camille Albane Henri 4"
+ },
+ {
+  "bouquet": 15,
+  "tournee": 12,
+  "salon": "Camille Albane Paris 13 Gobelins",
+  "brut": "Gobelins"
+ },
+ {
+  "bouquet": 17,
+  "tournee": 2,
+  "salon": "Camille Albane Paris 5 Saint-Germain",
+  "brut": "Camille Albane 88 Bd Saint-Germain, 75005 Paris (aime la couleur et le changement)"
+ },
+ {
+  "bouquet": 17,
+  "tournee": 3,
+  "salon": "Camille Albane Paris 13 Gobelins",
+  "brut": "Camille Albane Gobelins"
+ },
+ {
+  "bouquet": 17,
+  "tournee": 4,
+  "salon": "Camille Albane Roquette",
+  "brut": "Roquette"
+ },
+ {
+  "bouquet": 17,
+  "tournee": 6,
+  "salon": "Vog Coiffure Saint Dominique",
+  "brut": "Vog Coiffure Saint Dominique"
+ },
+ {
+  "bouquet": 17,
+  "tournee": 7,
+  "salon": "Camille Albane Paris 15 Félix Faure",
+  "brut": "Camille Albane Felix Faure"
+ },
+ {
+  "bouquet": 17,
+  "tournee": 8,
+  "salon": "Dessange Paris 15 Saint-Charles",
+  "brut": "Dessange Saint Charles"
+ },
+ {
+  "bouquet": 17,
+  "tournee": 9,
+  "salon": "Camille Albane Saint-Cloud",
+  "brut": "Camille Albane Saint-Cloud"
+ },
+ {
+  "bouquet": 17,
+  "tournee": 10,
+  "salon": "Toni & Guy Passy",
+  "brut": "Tony and Guy Passy"
+ },
+ {
+  "bouquet": 18,
+  "tournee": 2,
+  "salon": "Le Courcelles Coiffure",
+  "brut": "Courcelles coiffure, 4 boulevard de Courcelles 75017"
+ },
+ {
+  "bouquet": 18,
+  "tournee": 3,
+  "salon": "Camille Albane Paris 17 Pierre Demours",
+  "brut": "Camille Albane Paris 17 Demours"
+ },
+ {
+  "bouquet": 18,
+  "tournee": 6,
+  "salon": "Dessange République",
+  "brut": "Dessange Paris République"
+ },
+ {
+  "bouquet": 18,
+  "tournee": 7,
+  "salon": "Camille Albane Roquette",
+  "brut": "Camille Albane Roquette"
+ },
+ {
+  "bouquet": 18,
+  "tournee": 8,
+  "salon": "Camille Albane Nation",
+  "brut": "Camille Albane Nation"
+ },
+ {
+  "bouquet": 18,
+  "tournee": 11,
+  "salon": "Camille Albane Monge",
+  "brut": "Camille Albane Monge"
+ },
+ {
+  "bouquet": 19,
+  "tournee": 2,
+  "salon": "Dessange Paris 1 Saint-Honoré",
+  "brut": "Dessange, 6 rue du Chevalier saint Georges, 75001"
+ },
+ {
+  "bouquet": 19,
+  "tournee": 3,
+  "salon": "Le Courcelles Coiffure",
+  "brut": "Courcelles coiffure, 4 boulevard de Courcelles 75017"
+ },
+ {
+  "bouquet": 19,
+  "tournee": 4,
+  "salon": "Camille Albane Paris 17 Pierre Demours",
+  "brut": "Camille Albane 8 Rue Pierre Demours, 75017 Paris"
+ },
+ {
+  "bouquet": 20,
+  "tournee": 2,
+  "salon": "Camille Albane Paris 16 Rémusat",
+  "brut": "Camille Albane Remusat"
+ },
+ {
+  "bouquet": 20,
+  "tournee": 3,
+  "salon": "Dessange Paris 15 Saint-Charles",
+  "brut": "Dessange 135 Rue St Charles, 75015 Paris"
+ },
+ {
+  "bouquet": 21,
+  "tournee": 2,
+  "salon": "Camille Albane Paris 17 Pierre Demours",
+  "brut": "Camille Albane 8 Rue Pierre Demours, 75017 Paris"
+ },
+ {
+  "bouquet": 21,
+  "tournee": 9,
+  "salon": "Camille Albane Paris 13 Gobelins",
+  "brut": "Camille Albane Gobelins"
+ },
+ {
+  "bouquet": 21,
+  "tournee": 10,
+  "salon": "Camille Albane Paris 5 Saint-Germain",
+  "brut": "Camille Albane Saint Germain"
+ },
+ {
+  "bouquet": 22,
+  "tournee": 2,
+  "salon": "Salon Beaulieu",
+  "brut": "Salon Debeaulieu"
+ },
+ {
+  "bouquet": 22,
+  "tournee": 3,
+  "salon": "Camille Albane Paris 16 Rémusat",
+  "brut": "Camille Albane 16 Rue de Rémusat, 75016 Paris"
+ },
+ {
+  "bouquet": 23,
+  "tournee": 4,
+  "salon": "Vog Coiffure Saint Dominique",
+  "brut": "Vog Coiffure"
+ },
+ {
+  "bouquet": 23,
+  "tournee": 5,
+  "salon": "Salon Beaulieu",
+  "brut": "Salon Beaulieu"
+ },
+ {
+  "bouquet": 23,
+  "tournee": 6,
+  "salon": "Le Courcelles Coiffure",
+  "brut": "Le Courcelles Coiffure"
+ },
+ {
+  "bouquet": 24,
+  "tournee": 3,
+  "salon": "Salon Beaulieu",
+  "brut": "Salon Beaulieu"
+ },
+ {
+  "bouquet": 24,
+  "tournee": 4,
+  "salon": "Dessange République",
+  "brut": "Dessange République"
+ },
+ {
+  "bouquet": 24,
+  "tournee": 5,
+  "salon": "Camille Albane Paris 5 Saint-Germain",
+  "brut": "Camille Albane Paris 5 Saint-Germain"
+ },
+ {
+  "bouquet": 24,
+  "tournee": 12,
+  "salon": "Camille Albane Paris 16 Mozart",
+  "brut": "Mozart"
+ },
+ {
+  "bouquet": 25,
+  "tournee": 3,
+  "salon": "Dessange Paris 1 Saint-Honoré",
+  "brut": "Dessange, 6 rue du Chevalier saint Georges, 75001"
+ },
+ {
+  "bouquet": 25,
+  "tournee": 4,
+  "salon": "Le Courcelles Coiffure",
+  "brut": "Courcelles coiffure, 4 boulevard de Courcelles 75017"
+ },
+ {
+  "bouquet": 25,
+  "tournee": 8,
+  "salon": "Camille Albane Paris 5 Saint-Germain",
+  "brut": "Camille Albane Saint Germain"
+ },
+ {
+  "bouquet": 25,
+  "tournee": 9,
+  "salon": "Vog Coiffure Saint Dominique",
+  "brut": "Vog Coiffure"
+ },
+ {
+  "bouquet": 26,
+  "tournee": 3,
+  "salon": "Camille Albane Paris 4 Henri IV",
+  "brut": "Camille Albane Henri 4 (veut du blanc)"
+ },
+ {
+  "bouquet": 26,
+  "tournee": 4,
+  "salon": "Camille Albane Nation",
+  "brut": "Camille Albane Nation"
+ },
+ {
+  "bouquet": 26,
+  "tournee": 6,
+  "salon": "Camille Albane Paris 4 Henri IV",
+  "brut": "Camille Albane Henri 4"
+ },
+ {
+  "bouquet": 27,
+  "tournee": 3,
+  "salon": "Camille Albane Paris 5 Saint-Germain",
+  "brut": "Camille Albane 88 Bd Saint-Germain, 75005 Paris (aime la couleur et le changement)"
+ },
+ {
+  "bouquet": 27,
+  "tournee": 4,
+  "salon": "Camille Albane Monge",
+  "brut": "Camille Albane Monge"
+ },
+ {
+  "bouquet": 27,
+  "tournee": 6,
+  "salon": "Camille Albane Paris 15 Félix Faure",
+  "brut": "Camille Albane Paris 15 Felix Faure"
+ },
+ {
+  "bouquet": 28,
+  "tournee": 4,
+  "salon": "Camille Albane Saint-Cloud",
+  "brut": "Camille Albane 20 Bd de la République, 92210 Saint-Cloud"
+ },
+ {
+  "bouquet": 29,
+  "tournee": 4,
+  "salon": "Camille Albane Paris 16 Rémusat",
+  "brut": "Camille Albane 16 Rue de Rémusat, 75016 Paris"
+ },
+ {
+  "bouquet": 29,
+  "tournee": 5,
+  "salon": "Camille Albane Paris 16 Mozart",
+  "brut": "Camille Albane 119 Av. Mozart, 75016 Paris"
+ },
+ {
+  "bouquet": 29,
+  "tournee": 6,
+  "salon": "Toni & Guy Passy",
+  "brut": "Toni & Guy Passy"
+ },
+ {
+  "bouquet": 29,
+  "tournee": 7,
+  "salon": "Salon Beaulieu",
+  "brut": "Salon Debaulieu"
+ },
+ {
+  "bouquet": 29,
+  "tournee": 8,
+  "salon": "Dessange Paris 1 Saint-Honoré",
+  "brut": "Dessange paris 1"
+ },
+ {
+  "bouquet": 31,
+  "tournee": 4,
+  "salon": "Camille Albane Paris 13 Gobelins",
+  "brut": "Camille Albane Gobelins"
+ },
+ {
+  "bouquet": 31,
+  "tournee": 9,
+  "salon": "Camille Albane Paris 4 Henri IV",
+  "brut": "Camille Albane Henri 4"
+ },
+ {
+  "bouquet": 31,
+  "tournee": 10,
+  "salon": "Camille Albane Paris 13 Gobelins",
+  "brut": "Camille Albane Gobelins"
+ },
+ {
+  "bouquet": 31,
+  "tournee": 11,
+  "salon": "Camille Albane Saint-Cloud",
+  "brut": "Camille Albane Saint Cloud"
+ },
+ {
+  "bouquet": 32,
+  "tournee": 4,
+  "salon": "Camille Albane Paris 15 Félix Faure",
+  "brut": "Dessange Felix Faure"
+ },
+ {
+  "bouquet": 32,
+  "tournee": 5,
+  "salon": "Camille Albane Paris 16 Rémusat",
+  "brut": "rémusat"
+ },
+ {
+  "bouquet": 32,
+  "tournee": 6,
+  "salon": "Camille Albane Saint-Cloud",
+  "brut": "Camille Albane Saint-Cloud"
+ },
+ {
+  "bouquet": 32,
+  "tournee": 7,
+  "salon": "Dessange Paris 1 Saint-Honoré",
+  "brut": "Paris 1 Saint Honoré"
+ },
+ {
+  "bouquet": 32,
+  "tournee": 8,
+  "salon": "Camille Albane Paris 17 Pierre Demours",
+  "brut": "Camille Albane Pierre Demours"
+ },
+ {
+  "bouquet": 32,
+  "tournee": 9,
+  "salon": "Le Courcelles Coiffure",
+  "brut": "Le Courcelle Coiffure"
+ },
+ {
+  "bouquet": 32,
+  "tournee": 10,
+  "salon": "Camille Albane Monge",
+  "brut": "Monge"
+ },
+ {
+  "bouquet": 32,
+  "tournee": 11,
+  "salon": "Camille Albane Paris 13 Gobelins",
+  "brut": "Camille Albane Gobelins"
+ },
+ {
+  "bouquet": 33,
+  "tournee": 4,
+  "salon": "Toni & Guy Passy",
+  "brut": "Toni and Guy Passy"
+ },
+ {
+  "bouquet": 33,
+  "tournee": 6,
+  "salon": "Camille Albane Nation",
+  "brut": "Camille Albane Nation"
+ },
+ {
+  "bouquet": 33,
+  "tournee": 7,
+  "salon": "Camille Albane Paris 5 Saint-Germain",
+  "brut": "Camille Albane Saint-Germain"
+ },
+ {
+  "bouquet": 33,
+  "tournee": 12,
+  "salon": "Vog Coiffure Saint Dominique",
+  "brut": "Vog Coiffure"
+ },
+ {
+  "bouquet": 34,
+  "tournee": 4,
+  "salon": "Camille Albane Monge",
+  "brut": "Camille Albane Monge"
+ },
+ {
+  "bouquet": 34,
+  "tournee": 5,
+  "salon": "Camille Albane Paris 13 Gobelins",
+  "brut": "Gobelins"
+ },
+ {
+  "bouquet": 34,
+  "tournee": 6,
+  "salon": "Camille Albane Paris 5 Saint-Germain",
+  "brut": "Camille Albane Paris 5 Saint-Germain"
+ },
+ {
+  "bouquet": 34,
+  "tournee": 7,
+  "salon": "Vog Coiffure Saint Dominique",
+  "brut": "Vog Coiffure"
+ },
+ {
+  "bouquet": 35,
+  "tournee": 5,
+  "salon": "Dessange Paris 1 Saint-Honoré",
+  "brut": "Dessange Paris 1 Saint-Honoré"
+ },
+ {
+  "bouquet": 35,
+  "tournee": 6,
+  "salon": "Camille Albane Paris 17 Pierre Demours",
+  "brut": "Camille Albane Paris 17 Pierre Demours"
+ },
+ {
+  "bouquet": 35,
+  "tournee": 7,
+  "salon": "Le Courcelles Coiffure",
+  "brut": "Le Courcelles Coiffure"
+ },
+ {
+  "bouquet": 36,
+  "tournee": 5,
+  "salon": "Le Courcelles Coiffure",
+  "brut": "Le Courcelles Coiffure"
+ },
+ {
+  "bouquet": 36,
+  "tournee": 7,
+  "salon": "Dessange République",
+  "brut": "Dessange République"
+ },
+ {
+  "bouquet": 36,
+  "tournee": 8,
+  "salon": "Camille Albane Roquette",
+  "brut": "Camille Albane Roquette"
+ },
+ {
+  "bouquet": 36,
+  "tournee": 9,
+  "salon": "Camille Albane Nation",
+  "brut": "Camille Albane Nation"
+ },
+ {
+  "bouquet": 36,
+  "tournee": 10,
+  "salon": "Camille Albane Paris 5 Saint-Germain",
+  "brut": "Camille Albane Saint Germain"
+ },
+ {
+  "bouquet": 36,
+  "tournee": 11,
+  "salon": "Vog Coiffure Saint Dominique",
+  "brut": "Vog Coiffure"
+ },
+ {
+  "bouquet": 37,
+  "tournee": 5,
+  "salon": "Toni & Guy Passy",
+  "brut": "Toni and Guy Passy"
+ },
+ {
+  "bouquet": 37,
+  "tournee": 6,
+  "salon": "Salon Beaulieu",
+  "brut": "Salon Debeaulieu"
+ },
+ {
+  "bouquet": 37,
+  "tournee": 7,
+  "salon": "Camille Albane Paris 17 Pierre Demours",
+  "brut": "Camille Albane pierre demours"
+ },
+ {
+  "bouquet": 38,
+  "tournee": 5,
+  "salon": "Camille Albane Paris 15 Félix Faure",
+  "brut": "Camille Albane Paris 15 Felix Faure"
+ },
+ {
+  "bouquet": 38,
+  "tournee": 6,
+  "salon": "Camille Albane Paris 16 Rémusat",
+  "brut": "Camille Albane Paris 16 Rémusat"
+ },
+ {
+  "bouquet": 38,
+  "tournee": 7,
+  "salon": "Toni & Guy Passy",
+  "brut": "Tony and Guy Passy"
+ },
+ {
+  "bouquet": 38,
+  "tournee": 8,
+  "salon": "Salon Beaulieu",
+  "brut": "Salon Debaulieu"
+ },
+ {
+  "bouquet": 38,
+  "tournee": 9,
+  "salon": "Dessange Paris 1 Saint-Honoré",
+  "brut": "Dessage Paris 1"
+ },
+ {
+  "bouquet": 38,
+  "tournee": 10,
+  "salon": "Le Courcelles Coiffure",
+  "brut": "Le Courcelles Coiffure"
+ },
+ {
+  "bouquet": 39,
+  "tournee": 5,
+  "salon": "Dessange Paris 15 Saint-Charles",
+  "brut": "Dessange Paris 15 Saint-Charles"
+ },
+ {
+  "bouquet": 39,
+  "tournee": 6,
+  "salon": "Camille Albane Paris 16 Mozart",
+  "brut": "Camille Albane Paris 16 Mozart"
+ },
+ {
+  "bouquet": 39,
+  "tournee": 7,
+  "salon": "Camille Albane Paris 16 Rémusat",
+  "brut": "Rémusat"
+ },
+ {
+  "bouquet": 39,
+  "tournee": 8,
+  "salon": "Toni & Guy Passy",
+  "brut": "Toni and Guy Passy"
+ },
+ {
+  "bouquet": 39,
+  "tournee": 9,
+  "salon": "Salon Beaulieu",
+  "brut": "Salon Debaulieu"
+ },
+ {
+  "bouquet": 39,
+  "tournee": 10,
+  "salon": "Camille Albane Paris 17 Pierre Demours",
+  "brut": "Pierre Demours"
+ },
+ {
+  "bouquet": 41,
+  "tournee": 6,
+  "salon": "Dessange Paris 15 Saint-Charles",
+  "brut": "Dessange Paris 15 Saint-Charles"
+ },
+ {
+  "bouquet": 42,
+  "tournee": 6,
+  "salon": "Dessange Paris 1 Saint-Honoré",
+  "brut": "Dessange Paris 1 Saint-Honoré"
+ },
+ {
+  "bouquet": 44,
+  "tournee": 8,
+  "salon": "Camille Albane Paris 4 Henri IV",
+  "brut": "Camille Albane Henri 4"
+ },
+ {
+  "bouquet": 44,
+  "tournee": 9,
+  "salon": "Camille Albane Paris 16 Mozart",
+  "brut": "Camille Albane Mozart"
+ },
+ {
+  "bouquet": 44,
+  "tournee": 10,
+  "salon": "Camille Albane Paris 16 Rémusat",
+  "brut": "Rémusat"
+ },
+ {
+  "bouquet": 45,
+  "tournee": 7,
+  "salon": "Dessange Paris 15 Saint-Charles",
+  "brut": "Dessange Saint Charles"
+ },
+ {
+  "bouquet": 45,
+  "tournee": 9,
+  "salon": "Camille Albane Monge",
+  "brut": "Camille Albane Monge"
+ },
+ {
+  "bouquet": 45,
+  "tournee": 11,
+  "salon": "Camille Albane Paris 5 Saint-Germain",
+  "brut": "Camille Albane Saint Germain"
+ },
+ {
+  "bouquet": 45,
+  "tournee": 12,
+  "salon": "Vog Coiffure Saint Dominique",
+  "brut": "Vog Coiffure"
+ },
+ {
+  "bouquet": 46,
+  "tournee": 7,
+  "salon": "Dessange Levallois",
+  "brut": "Dessange Levallois"
+ },
+ {
+  "bouquet": 47,
+  "tournee": 8,
+  "salon": "Camille Albane Monge",
+  "brut": "Camille Albane Monge"
+ },
+ {
+  "bouquet": 47,
+  "tournee": 9,
+  "salon": "Camille Albane Paris 15 Félix Faure",
+  "brut": "Camille Albane Felix Faure"
+ },
+ {
+  "bouquet": 47,
+  "tournee": 10,
+  "salon": "Camille Albane Paris 15 Félix Faure",
+  "brut": "Camille Albane Felix Faure"
+ },
+ {
+  "bouquet": 47,
+  "tournee": 11,
+  "salon": "Vog Coiffure Saint Dominique",
+  "brut": "Vog Coiffure"
+ },
+ {
+  "bouquet": 48,
+  "tournee": 8,
+  "salon": "Camille Albane Paris 16 Rémusat",
+  "brut": "Camille Albane Paris 16 Remusat"
+ },
+ {
+  "bouquet": 48,
+  "tournee": 9,
+  "salon": "Toni & Guy Passy",
+  "brut": "Toni and Guy Passy"
+ },
+ {
+  "bouquet": 48,
+  "tournee": 10,
+  "salon": "Salon Beaulieu",
+  "brut": "Salon Debeaulieu"
+ },
+ {
+  "bouquet": 48,
+  "tournee": 11,
+  "salon": "Camille Albane Paris 17 Pierre Demours",
+  "brut": "Pierre Demours"
+ },
+ {
+  "bouquet": 49,
+  "tournee": 8,
+  "salon": "Camille Albane Paris 15 Félix Faure",
+  "brut": "Camille Albane Paris 15 Felix Faure"
+ },
+ {
+  "bouquet": 49,
+  "tournee": 9,
+  "salon": "Dessange Paris 15 Saint-Charles",
+  "brut": "Dessange Paris 15 Saint-Charles"
+ },
+ {
+  "bouquet": 50,
+  "tournee": 9,
+  "salon": "Dessange Levallois",
+  "brut": "Dessange Levallois"
+ },
+ {
+  "bouquet": 51,
+  "tournee": 10,
+  "salon": "Camille Albane Paris 4 Henri IV",
+  "brut": "Camille Albane Henri 4"
+ },
+ {
+  "bouquet": 53,
+  "tournee": 11,
+  "salon": "Camille Albane Roquette",
+  "brut": "Camille Albane Roquette"
+ },
+ {
+  "bouquet": 53,
+  "tournee": 12,
+  "salon": "Camille Albane Nation",
+  "brut": "Camille Albane Nation"
+ },
+ {
+  "bouquet": 55,
+  "tournee": 11,
+  "salon": "Dessange République",
+  "brut": "Dessange République"
+ },
+ {
+  "bouquet": 55,
+  "tournee": 12,
+  "salon": "Camille Albane Roquette",
+  "brut": "Camille albane roquette"
+ },
+ {
+  "bouquet": 56,
+  "tournee": 11,
+  "salon": "Camille Albane Paris 15 Félix Faure",
+  "brut": "Felix Faure"
+ },
+ {
+  "bouquet": 57,
+  "tournee": 11,
+  "salon": "Dessange Paris 15 Saint-Charles",
+  "brut": "Saint Charles"
+ },
+ {
+  "bouquet": 60,
+  "tournee": 12,
+  "salon": "Dessange République",
+  "brut": "Dessange Republique"
+ },
+ {
+  "bouquet": 61,
+  "tournee": 12,
+  "salon": "Camille Albane Paris 4 Henri IV",
+  "brut": "Camille Albane Paris 4 Henri IV"
+ },
+ {
+  "bouquet": 62,
+  "tournee": 12,
+  "salon": "Camille Albane Paris 5 Saint-Germain",
+  "brut": "Camille Albane Saint Germain"
+ },
+ {
+  "bouquet": 63,
+  "tournee": 12,
+  "salon": "Dessange Paris 1 Saint-Honoré",
+  "brut": "Camille Albane Paris Saint Honoré"
+ },
+ {
+  "bouquet": 64,
+  "tournee": 12,
+  "salon": "Camille Albane Monge",
+  "brut": "Camille Albane Rue Monge"
+ },
+ {
+  "bouquet": 65,
+  "tournee": 12,
+  "salon": "Dessange Paris 15 Saint-Charles",
+  "brut": "Dessange Saint Charles"
+ },
+ {
+  "bouquet": 66,
+  "tournee": 12,
+  "salon": "Camille Albane Paris 15 Félix Faure",
+  "brut": "Felix Faure"
+ },
+ {
+  "bouquet": 67,
+  "tournee": 12,
+  "salon": "Camille Albane Paris 16 Rémusat",
+  "brut": "Rémusat"
+ },
+ {
+  "bouquet": 68,
+  "tournee": 12,
+  "salon": "Salon Beaulieu",
+  "brut": "Debaulieu"
+ },
+ {
+  "bouquet": 69,
+  "tournee": 12,
+  "salon": "Camille Albane Paris 17 Pierre Demours",
+  "brut": "Pierre Demours"
+ },
+ {
+  "bouquet": 70,
+  "tournee": 12,
+  "salon": "Mona Coiffure",
+  "brut": "Mona Coiffure"
+ }
+]

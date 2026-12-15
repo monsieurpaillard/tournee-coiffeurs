@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% from "_bouquet.html" import vignette %}
+{% block classe %}ecran-swipe{% endblock %}
+{% block contenu %}
+{% set b = m.bouquet_pose %}
+<p class="progression">Arrêt {{ arret.ordre }}/{{ total }} · tournée {{ t.numero }} · <a href="/tournees/{{ t.id }}">voir tous les arrêts</a></p>
+<h1>{{ arret.lieu.nom }}</h1>
+{% if m.emplacement.libelle %}<p class="sous">{{ m.emplacement.libelle }}</p>{% endif %}
+<p class="gouts">{% if arret.lieu.gouts_texte %}Goûts : {{ arret.lieu.gouts_texte }}{% else %}Pas de préférence connue.{% endif %}</p>
+
+{% if alerte %}
+<div class="alerte" role="alert">
+  <p>{{ alerte.texte }}</p>
+  {% if alerte.type == "deja_eu" %}
+  <form method="post" action="/mouvements/{{ m.id }}/choisir">
+    <input type="hidden" name="numero" value="{{ numero }}"><input type="hidden" name="confirmer" value="1">
+    <button class="btn">Le poser quand même</button>
+  </form>
+  {% endif %}
+</div>
+{% endif %}
+
+<div class="carte" id="carte" {% if b %}data-bouquet="{{ b.id }}"{% endif %}>
+  {% if b %}
+    {{ vignette(b, "grande") }}
+    <div class="legende">
+      <strong>{{ b.libelle }}</strong>
+      <span class="sous">
+        {% if b.couleurs %}{{ b.couleurs|join(", ") }}{% endif %}{% if b.forme %} · {{ LIBELLES_FORME[b.forme] }}{% endif %}
+      </span>
+      <div>{% if m.origine == "repris" %}Repris à {{ origine_lieu }} (arrêt {{ m.origine_arret_ordre }}){% else %}Vient de l'atelier{% endif %}</div>
+      {% if m.exception == "deja_eu" %}<div class="attention">Exception : ce client a déjà eu ce bouquet dans les 12 derniers mois, rien d'autre n'est disponible.</div>{% endif %}
+    </div>
+  {% else %}
+    <div class="vignette grande vide">Aucun bouquet disponible pour cet arrêt</div>
+  {% endif %}
+</div>
+<p class="recupere">Récupère ici : <strong>{{ m.bouquet_repris.libelle if m.bouquet_repris else "rien" }}</strong></p>
+
+<div class="actions">
+  {% if b %}<button type="button" class="btn non" id="ouvrir-refus">← Refuser</button>{% endif %}
+  <form method="post" action="/mouvements/{{ m.id }}/valider" id="form-valider">
+    <button class="btn ok plein">{{ "Valider →" if b else "Passer sans bouquet →" }}</button>
+  </form>
+</div>
+
+<form method="post" action="/mouvements/{{ m.id }}/choisir" class="rangee choisir">
+  <label for="numero">Ou choisir un numéro</label>
+  <input id="numero" name="numero" inputmode="numeric" pattern="[0-9]*" placeholder="N°" required>
+  <button class="btn clair">Proposer</button>
+</form>
+
+{% if b %}
+<dialog id="refus">
+  <form method="post" action="/mouvements/{{ m.id }}/refuser" class="motifs">
+    <h2>Pourquoi refuser {{ b.libelle }} ?</h2>
+    {% if m.origine != "repris" %}<button class="btn clair plein" name="motif" value="pas_en_stock">Pas en stock cette fois</button>{% endif %}
+    <button class="btn clair plein" name="motif" value="ne_convient_pas">Ne convient pas à ce salon</button>
+    <button class="btn clair plein" name="motif" value="nexiste_plus">N'existe plus</button>
+    <button class="lien" type="button" id="fermer-refus">Annuler</button>
+  </form>
+</dialog>
+{% endif %}
+{% endblock %}
+{% block scripts %}<script src="/static/swipe.js"></script>{% endblock %}

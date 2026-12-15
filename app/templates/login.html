@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block nav %}{% endblock %}
+{% block contenu %}
+<form method="post" action="/login" class="login">
+  <h1>Tournée coiffeurs</h1>
+  <p class="sous">Maison Amarante</p>
+  <label for="password">Mot de passe</label>
+  <input id="password" name="password" type="password" autocomplete="current-password" autofocus required>
+  {% if erreur %}<p class="alerte" role="alert">Mot de passe incorrect.</p>{% endif %}
+  <button class="btn plein">Entrer</button>
+</form>
+{% endblock %}

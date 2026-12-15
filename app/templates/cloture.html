@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block contenu %}
+<h1>Clôturer la tournée {{ t.numero }}</h1>
+<p class="sous">{{ t.date|date_fr }}. Laisse vide ce qui s'est passé comme prévu ; corrige seulement ce qui a changé. La clôture met à jour l'historique et ne se défait pas.</p>
+{% if erreur %}<p class="alerte" role="alert">{{ erreur }}</p>{% endif %}
+<form method="post" action="/tournees/{{ t.id }}/cloture">
+<ul class="liste">
+{% for a in t.arrets %}{% for m in a.mouvements %}
+  <li class="ligne"><div class="corps">
+    <strong>{{ a.ordre }}. {{ a.lieu.nom }}</strong>{% if m.emplacement.libelle %} <span class="sous">· {{ m.emplacement.libelle }}</span>{% endif %}
+    <div>Prévu : amène {{ m.bouquet_pose.libelle if m.bouquet_pose else "rien" }}, récupère {{ m.bouquet_repris.libelle if m.bouquet_repris else "rien" }}</div>
+    <div class="rangee">
+      <label>Posé en réalité <input name="pose_{{ m.id }}" inputmode="numeric" pattern="[0-9]*" placeholder="N°" value="{{ saisie.get('pose_' ~ m.id, '') }}"></label>
+      <label>Repris en réalité <input name="repris_{{ m.id }}" inputmode="numeric" pattern="[0-9]*" placeholder="N°" value="{{ saisie.get('repris_' ~ m.id, '') }}"></label>
+    </div>
+    <label class="puce"><input type="checkbox" name="pasfait_{{ m.id }}" value="1" {{ "checked" if saisie.get('pasfait_' ~ m.id) }}> Arrêt non fait (rien posé, rien repris)</label>
+  </div></li>
+{% endfor %}{% endfor %}
+</ul>
+<button class="btn plein">Clôturer la tournée</button>
+</form>
+{% endblock %}
