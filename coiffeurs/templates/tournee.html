@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_bouquet.html" import vignette %}
+{% from "_bouquet.html" import vignette with context %}
 {% block contenu %}
 <h1>Tournée {{ t.numero }}</h1>
 <p class="sous">{{ t.date|date_fr }} · {{ pluriel(t.arrets|length, "arrêt") }}</p>

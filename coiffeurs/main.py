@@ -1,10 +1,10 @@
 """Création de l'appli."""
+import mimetypes
 import secrets
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
-from fastapi.responses import FileResponse, RedirectResponse
-from fastapi.staticfiles import StaticFiles
+from fastapi.responses import RedirectResponse, Response
 from starlette.middleware.sessions import SessionMiddleware
 
 from coiffeurs import auth, config, models, services, storage  # noqa: F401  (models : enregistre les tables)
@@ -55,7 +55,16 @@ def create_app(acces_libre: bool = False) -> FastAPI:
         same_site="lax",
         session_cookie="tc_session",
     )
-    app.mount("/static", StaticFiles(directory=str(STATIC)), name="static")
+
+    @app.get("/static/{chemin:path}")
+    def statique(chemin: str):
+        # Lecture directe (fichiers petits) : pas de réponse fichier asynchrone, pour rester sûr une fois
+        # l'appli montée dans une appli WSGI.
+        fichier = (STATIC / chemin).resolve()
+        if STATIC.resolve() not in fichier.parents or not fichier.is_file():
+            raise HTTPException(404)
+        genre = mimetypes.guess_type(fichier.name)[0] or "application/octet-stream"
+        return Response(fichier.read_bytes(), media_type=genre, headers={"Cache-Control": "public, max-age=3600"})
 
     @app.exception_handler(auth.NonConnecte)
     def _vers_login(request, exc):
@@ -72,7 +81,8 @@ def create_app(acces_libre: bool = False) -> FastAPI:
         fichier = storage.DOSSIER_LOCAL / nom
         if "/" in nom or nom.startswith(".") or not fichier.is_file():
             raise HTTPException(404)
-        return FileResponse(fichier, headers={"Cache-Control": "public, max-age=86400"})
+        return Response(fichier.read_bytes(), media_type="image/jpeg",
+                        headers={"Cache-Control": "public, max-age=86400"})
 
     app.include_router(auth.router)
     app.include_router(etat.router)

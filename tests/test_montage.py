@@ -50,3 +50,12 @@ def test_photos_servies_depuis_le_dossier_de_donnees(engine, session, tmp_path, 
 def test_cookie_de_session_distinct_de_celui_de_l_outil_interne(engine):
     r = TestClient(create_app()).post("/login", data={"password": "test"}, follow_redirects=False)
     assert "tc_session=" in r.headers["set-cookie"] and not r.headers["set-cookie"].startswith("session=")
+
+
+def test_fichiers_statiques_servis_et_pas_d_evasion(engine):
+    c = TestClient(create_app())
+    r = c.get("/static/app.css")
+    assert r.status_code == 200 and "text/css" in r.headers["content-type"]
+    assert c.get("/static/../main.py").status_code == 404
+    assert c.get("/static/%2e%2e/main.py").status_code == 404
+    assert c.get("/photos/..%2fcoiffeurs.db").status_code == 404
