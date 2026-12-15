@@ -144,12 +144,8 @@ def proposer(ctx: Contexte) -> Plan:
                 elif au_stock:
                     choix, origine = min(au_stock, key=lambda b: _cle(ctx, slot, b)), "atelier"
                 else:
-                    deja = [b for b in libres(list(bord) + list(stock)) if raisons(ctx, slot, b) == ["deja_eu"]]
-                    if deja:
-                        choix = min(deja, key=lambda b: (ctx.derniere_pose[(slot.lieu_id, b)], b))
-                        origine, exception = ("repris" if choix in bord else "atelier"), "deja_eu"
-                    else:
-                        choix, origine, exception = None, None, "aucun_candidat"
+                    # Rien de permis : on ne propose rien. Jamais un bouquet que le lieu a déjà eu.
+                    choix, origine, exception = None, None, "aucun_candidat"
 
             origine_ordre = None
             if origine == "atelier":

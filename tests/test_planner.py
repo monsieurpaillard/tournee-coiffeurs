@@ -76,11 +76,17 @@ def test_chaque_demi_journee_repart_du_stock():
     assert [ch.demi_journee for ch in p.chargements] == ["matin", "aprem"]
 
 
-def test_exception_deja_eu_quand_rien_d_autre():
+def test_jamais_de_bouquet_deja_eu_meme_s_il_n_y_a_rien_d_autre():
     c = ctx(slots=[slot(1, lieu=1)], atelier={10}, derniere_pose={(1, 10): date(2026, 6, 1)},
             jour=date(2027, 1, 6))
     a = proposer(c).affectations[0]
-    assert (a.bouquet_id, a.exception) == (10, "deja_eu")
+    assert (a.bouquet_id, a.exception) == (None, "aucun_candidat")
+
+
+def test_jamais_de_bouquet_deja_eu_meme_repris_en_route():
+    c = ctx(slots=[slot(1, lieu=1, en_place=20), slot(2, lieu=2)], atelier={10},
+            derniere_pose={(2, 20): date(2026, 9, 1), (2, 10): date(2026, 10, 1)}, jour=date(2027, 1, 6))
+    assert proposer(c).affectations[1].bouquet_id is None
 
 
 def test_stock_vide_donne_aucun_candidat_sans_erreur():

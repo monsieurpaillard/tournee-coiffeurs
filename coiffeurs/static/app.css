@@ -89,3 +89,8 @@ legend { font-size: 13px; color: var(--doux); padding: 0 4px; }
 label { font-size: 14px; color: var(--doux); }
 label input, label select { margin-left: 4px; color: var(--encre); }
 .nav .retour { flex: none; padding: 10px 8px; color: #fff; }
+/* iPhone, appli installée sur l'écran d'accueil : ne rien glisser sous l'encoche ni sous la barre du bas. */
+.nav { padding-top: calc(8px + env(safe-area-inset-top)); padding-left: calc(12px + env(safe-area-inset-left));
+  padding-right: calc(12px + env(safe-area-inset-right)); }
+body:not(:has(.nav)) main { padding-top: calc(16px + env(safe-area-inset-top)); }
+main { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
